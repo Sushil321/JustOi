@@ -1,0 +1,1288 @@
+{
+  "month": "2026-10",
+  "reference_date": "2026-10-06",
+  "generated_at": "2026-12-23T18:05:40.552Z",
+  "stock_count": 213,
+  "banned_count": 3,
+  "unmatched_symbols": [],
+  "stocks": [
+    {
+      "symbol": "360ONE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE466L01038"
+    },
+    {
+      "symbol": "ABB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE117A01022"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE674K01013"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE931S01010"
+    },
+    {
+      "symbol": "ADANIENT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE423A01024"
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE364U01010"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE742F01042"
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE814H01029"
+    },
+    {
+      "symbol": "ALKEM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE540L01014"
+    },
+    {
+      "symbol": "AMBER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE371P01015"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "is_fno": true,
+      "is_banned_on_reference_date": true,
+      "equity_key": "NSE_EQ|INE079A01024"
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE463V01026"
+    },
+    {
+      "symbol": "ANGELONE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE732I01021"
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE702C01027"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE437A01024"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE208A01029"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE021A01026"
+    },
+    {
+      "symbol": "ASTRAL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE006I01046"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE0LEZ01016"
+    },
+    {
+      "symbol": "AUBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE949L01017"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE406A01037"
+    },
+    {
+      "symbol": "AXISBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE238A01034"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE917I01010"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE918I01026"
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE118A01012"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE296A01032"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "is_fno": true,
+      "is_banned_on_reference_date": true,
+      "equity_key": "NSE_EQ|INE545U01014"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE028A01039"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE084A01016"
+    },
+    {
+      "symbol": "BDL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE171Z01026"
+    },
+    {
+      "symbol": "BEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE263A01024"
+    },
+    {
+      "symbol": "BHARATFORG",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE465A01025"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE397D01024"
+    },
+    {
+      "symbol": "BHEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE257A01026"
+    },
+    {
+      "symbol": "BIOCON",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE376G01013"
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE472A01039"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE323A01026"
+    },
+    {
+      "symbol": "BPCL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE029A01011"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE216A01030"
+    },
+    {
+      "symbol": "BSE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE118H01025"
+    },
+    {
+      "symbol": "CAMS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE596I01020"
+    },
+    {
+      "symbol": "CANBK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE476A01022"
+    },
+    {
+      "symbol": "CDSL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE736A01011"
+    },
+    {
+      "symbol": "CGPOWER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE067A01029"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE121A01024"
+    },
+    {
+      "symbol": "CIPLA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE059A01026"
+    },
+    {
+      "symbol": "COALINDIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE522F01014"
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE704P01025"
+    },
+    {
+      "symbol": "COFORGE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE591G01025"
+    },
+    {
+      "symbol": "COLPAL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE259A01022"
+    },
+    {
+      "symbol": "CONCOR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE111A01025"
+    },
+    {
+      "symbol": "CROMPTON",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE299U01018"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE298A01020"
+    },
+    {
+      "symbol": "DABUR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE016A01026"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE148O01028"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE361B01024"
+    },
+    {
+      "symbol": "DIXON",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE935N01020"
+    },
+    {
+      "symbol": "DLF",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE271C01023"
+    },
+    {
+      "symbol": "DMART",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE192R01011"
+    },
+    {
+      "symbol": "DRREDDY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE089A01031"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE066A01021"
+    },
+    {
+      "symbol": "ENRIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE1NPP01017"
+    },
+    {
+      "symbol": "ETERNAL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE758T01015"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE171A01029"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE451A01017"
+    },
+    {
+      "symbol": "FORTIS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE061F01013"
+    },
+    {
+      "symbol": "GAIL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE129A01019"
+    },
+    {
+      "symbol": "GLENMARK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE935A01035"
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE776C01039"
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE260B01028"
+    },
+    {
+      "symbol": "GODREJCP",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE102D01028"
+    },
+    {
+      "symbol": "GODREJPROP",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE484J01027"
+    },
+    {
+      "symbol": "GRASIM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE047A01021"
+    },
+    {
+      "symbol": "GVT&D",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE200A01026"
+    },
+    {
+      "symbol": "HAL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE066F01020"
+    },
+    {
+      "symbol": "HAVELLS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE176B01034"
+    },
+    {
+      "symbol": "HCLTECH",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE860A01027"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE127D01025"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE040A01034"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE795G01014"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE158A01026"
+    },
+    {
+      "symbol": "HINDALCO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE038A01020"
+    },
+    {
+      "symbol": "HINDPETRO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE094A01015"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE030A01027"
+    },
+    {
+      "symbol": "HINDZINC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE267A01025"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE0V6F01027"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE090A01021"
+    },
+    {
+      "symbol": "ICICIGI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE765G01017"
+    },
+    {
+      "symbol": "ICICIPRULI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE726G01019"
+    },
+    {
+      "symbol": "IDEA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE669E01016"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE092T01019"
+    },
+    {
+      "symbol": "IEX",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE022Q01020"
+    },
+    {
+      "symbol": "INDHOTEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE053A01029"
+    },
+    {
+      "symbol": "INDIANB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE562A01011"
+    },
+    {
+      "symbol": "INDIGO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE646L01027"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE095A01012"
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE121J01017"
+    },
+    {
+      "symbol": "INFY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE009A01021"
+    },
+    {
+      "symbol": "INOXWIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE066P01011"
+    },
+    {
+      "symbol": "IOC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE242A01010"
+    },
+    {
+      "symbol": "IREDA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE202E01016"
+    },
+    {
+      "symbol": "IRFC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE053F01010"
+    },
+    {
+      "symbol": "ITC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE154A01025"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE749A01030"
+    },
+    {
+      "symbol": "JIOFIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE758E01017"
+    },
+    {
+      "symbol": "JSWENERGY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE121E01018"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE019A01038"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE797F01020"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE303R01014"
+    },
+    {
+      "symbol": "KAYNES",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE918Z01012"
+    },
+    {
+      "symbol": "KEI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE878B01027"
+    },
+    {
+      "symbol": "KFINTECH",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE138Y01010"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE237A01036"
+    },
+    {
+      "symbol": "KPITTECH",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE04I401011"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE947Q01028"
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE115A01026"
+    },
+    {
+      "symbol": "LICI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE0J1Y01017"
+    },
+    {
+      "symbol": "LODHA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE670K01029"
+    },
+    {
+      "symbol": "LT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE018A01030"
+    },
+    {
+      "symbol": "LTF",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE498L01015"
+    },
+    {
+      "symbol": "LTM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE214T01019"
+    },
+    {
+      "symbol": "LUPIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE326A01037"
+    },
+    {
+      "symbol": "M&M",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE101A01026"
+    },
+    {
+      "symbol": "MAHABANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE457A01014"
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE522D01027"
+    },
+    {
+      "symbol": "MANKIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE634S01028"
+    },
+    {
+      "symbol": "MARICO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE196A01026"
+    },
+    {
+      "symbol": "MARUTI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE585B01010"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE027H01010"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE249Z01020"
+    },
+    {
+      "symbol": "MCX",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE745G01043"
+    },
+    {
+      "symbol": "MFSL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE180A01020"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE775A01035"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE338I01027"
+    },
+    {
+      "symbol": "MPHASIS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE356A01018"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE414G01012"
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE298J01013"
+    },
+    {
+      "symbol": "NATIONALUM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE139A01034"
+    },
+    {
+      "symbol": "NAUKRI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE663F01032"
+    },
+    {
+      "symbol": "NBCC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE095N01031"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE239A01024"
+    },
+    {
+      "symbol": "NHPC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE848E01016"
+    },
+    {
+      "symbol": "NMDC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE584A01023"
+    },
+    {
+      "symbol": "NTPC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE733E01010"
+    },
+    {
+      "symbol": "NYKAA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE388Y01029"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE093I01010"
+    },
+    {
+      "symbol": "OFSS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE881D01027"
+    },
+    {
+      "symbol": "OIL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE274J01014"
+    },
+    {
+      "symbol": "ONGC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE213A01029"
+    },
+    {
+      "symbol": "PAGEIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE761H01022"
+    },
+    {
+      "symbol": "PATANJALI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE619A01035"
+    },
+    {
+      "symbol": "PAYTM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE982J01020"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE262H01021"
+    },
+    {
+      "symbol": "PETRONET",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE347G01014"
+    },
+    {
+      "symbol": "PFC",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE134E01011"
+    },
+    {
+      "symbol": "PGEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE457L01029"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE211B01039"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE318A01026"
+    },
+    {
+      "symbol": "PIIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE603J01030"
+    },
+    {
+      "symbol": "PNB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE160A01022"
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE572E01012"
+    },
+    {
+      "symbol": "POLICYBZR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE417T01026"
+    },
+    {
+      "symbol": "POLYCAB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE455K01017"
+    },
+    {
+      "symbol": "POWERGRID",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE752E01010"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE07Y701011"
+    },
+    {
+      "symbol": "PREMIERENE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE0BS701011"
+    },
+    {
+      "symbol": "PRESTIGE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE811K01011"
+    },
+    {
+      "symbol": "RADICO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE944F01028"
+    },
+    {
+      "symbol": "RBLBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE976G01028"
+    },
+    {
+      "symbol": "RECLTD",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE020B01018"
+    },
+    {
+      "symbol": "RELIANCE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE002A01018"
+    },
+    {
+      "symbol": "RVNL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE415G01027"
+    },
+    {
+      "symbol": "SAGILITY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE0W2G01015"
+    },
+    {
+      "symbol": "SAIL",
+      "is_fno": true,
+      "is_banned_on_reference_date": true,
+      "equity_key": "NSE_EQ|INE114A01011"
+    },
+    {
+      "symbol": "SBICARD",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE018E01016"
+    },
+    {
+      "symbol": "SBILIFE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE123W01016"
+    },
+    {
+      "symbol": "SBIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE062A01020"
+    },
+    {
+      "symbol": "SHREECEM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE070A01015"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE721A01047"
+    },
+    {
+      "symbol": "SIEMENS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE003A01024"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE343H01029"
+    },
+    {
+      "symbol": "SONACOMS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE073K01018"
+    },
+    {
+      "symbol": "SRF",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE647A01010"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE044A01036"
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE195A01028"
+    },
+    {
+      "symbol": "SUZLON",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE040H01021"
+    },
+    {
+      "symbol": "SWIGGY",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE00H001014"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE192A01025"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE670A01012"
+    },
+    {
+      "symbol": "TATAPOWER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE245A01021"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE081A01020"
+    },
+    {
+      "symbol": "TCS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE467B01029"
+    },
+    {
+      "symbol": "TECHM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE669C01036"
+    },
+    {
+      "symbol": "TIINDIA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE974X01010"
+    },
+    {
+      "symbol": "TITAN",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE280A01028"
+    },
+    {
+      "symbol": "TMPV",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE155A01022"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE685A01028"
+    },
+    {
+      "symbol": "TRENT",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE849A01020"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE494B01023"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE551W01018"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE481G01011"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE692A01016"
+    },
+    {
+      "symbol": "UNITDSPR",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE854D01024"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE405E01023"
+    },
+    {
+      "symbol": "UPL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE628A01036"
+    },
+    {
+      "symbol": "VBL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE200M01039"
+    },
+    {
+      "symbol": "VEDL",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE205A01025"
+    },
+    {
+      "symbol": "VMM",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE01EA01019"
+    },
+    {
+      "symbol": "VOLTAS",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE226A01021"
+    },
+    {
+      "symbol": "WAAREEENER",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE377N01017"
+    },
+    {
+      "symbol": "WIPRO",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE075A01022"
+    },
+    {
+      "symbol": "YESBANK",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE528G01035"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "is_fno": true,
+      "is_banned_on_reference_date": false,
+      "equity_key": "NSE_EQ|INE010B01027"
+    }
+  ]
+}

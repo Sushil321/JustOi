@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-05",
+  "cycle_month": "2026-11",
+  "monthly_total": 218,
+  "eligible": 215,
+  "excluded": 3,
+  "expiry_summary": {
+    "2026-11-23": 215
+  },
+  "results": {
+    "ok": 215
+  }
+}

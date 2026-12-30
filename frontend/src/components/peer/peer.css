@@ -1,0 +1,25 @@
+.peer-panel { border: 1px solid var(--border); border-radius: 12px; background: var(--card); padding: 14px 16px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06); }
+.peer-head, .peer-group-title { display: flex; align-items: center; gap: 10px; }
+.peer-head { justify-content: space-between; }
+.peer-symbol { font-size: 17px; }
+.peer-group { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.peer-scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.peer-score { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.peer-score-label { color: var(--muted); font-size: 12px; }
+.peer-score-value { font-size: 22px; font-weight: 700; }
+.peer-bar { height: 6px; border-radius: 99px; background: #e2e8f0; overflow: hidden; }
+.peer-bar div { height: 100%; background: var(--accent); }
+.peer-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+.peer-table { width: 100%; min-width: 560px; table-layout: fixed; border-collapse: collapse; }
+.peer-table th, .peer-table td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+.peer-table th:last-child, .peer-table td:last-child { text-align: center; }
+.peer-table th { background: #f8fafc; color: var(--muted); font-size: 12px; font-weight: 600; }
+.peer-section td { background: #f1f5f9; font-size: 12px; font-weight: 700; color: var(--muted); }
+.peer-selected td { background: #fff7d6; }
+.peer-tag { margin-left: 8px; padding: 2px 8px; border-radius: 99px; background: #eef2ff; font-size: 11px; font-weight: 500; }
+.peer-pill, .peer-dot { display: inline-block; border-radius: 99px; font-weight: 600; }
+.peer-pill { padding: 2px 10px; font-size: 12px; }
+.peer-dot { width: 24px; line-height: 24px; text-align: center; }
+.bull { background: #dcfce7; color: #15803d; }
+.bear { background: #fee2e2; color: #b91c1c; }
+.flat { background: #f1f5f9; color: #475569; }

@@ -1,0 +1,44 @@
+{
+  "month": "2026-11",
+  "config": {
+    "openingTimes": [
+      "09:15",
+      "09:16",
+      "09:17",
+      "09:18",
+      "09:19"
+    ],
+    "decisionTime": "09:20",
+    "entryEnd": "10:30",
+    "timeExit": "15:10",
+    "minSymbols": 40,
+    "topCandidatesPerSide": 3,
+    "minMovePct": 0.35,
+    "minBodyPct": 55,
+    "minCloseLocation": 0.75,
+    "breadthLongMin": 0.55,
+    "breadthShortMax": 0.45,
+    "minRiskPct": 0.25,
+    "maxRiskPct": 1.25,
+    "targetR": 2,
+    "breakevenAtR": 1,
+    "trailStartR": 1.5,
+    "trailDistanceR": 1,
+    "estimatedRoundTripCostPct": 0.1
+  },
+  "summary": {
+    "testedDays": 19,
+    "daysWithTrades": 4,
+    "noTradeDays": 15,
+    "totalTrades": 4,
+    "buyTrades": 3,
+    "sellTrades": 1,
+    "wins": 1,
+    "losses": 3,
+    "winRatePct": 25,
+    "averageNetR": -0.352,
+    "netR": -1.41,
+    "profitFactor": 0.38,
+    "maxDrawdownR": 1.41
+  }
+}

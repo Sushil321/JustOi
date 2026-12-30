@@ -1,0 +1,17 @@
+.movers-table > tbody > tr.movers-row-open {
+  background: #fde9a9;
+  scroll-margin-top: 4px;
+}
+
+.movers-table > tbody > tr.movers-peer-row > td {
+  padding: 0;
+  white-space: normal;
+  background: #fff;
+}
+
+/* Fills the screen under the stock; long peer lists scroll inside */
+.movers-peer-box {
+  height: var(--peer-height, 75vh);
+  overflow: auto;
+  padding: 8px;
+}

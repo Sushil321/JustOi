@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-05",
+  "count": 4,
+  "excluded": [
+    {
+      "symbol": "KAYNES",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "SAIL",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "reason": "no_active_futures"
+    },
+    {
+      "symbol": "APARINDS",
+      "reason": "no_active_futures"
+    }
+  ]
+}

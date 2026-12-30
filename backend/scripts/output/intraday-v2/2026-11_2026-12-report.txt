@@ -1,0 +1,355 @@
+INTRADAY BACKTEST 2026-11 to 2026-12
+27 of 55 trades succeeded, 28 failed. Total profit/loss: Rs 1918 on capital Rs 100000.
+
+MONTHLY
+2026-11: 14/27 succeeded | profit days 7, loss days 7 | P&L Rs 3210
+2026-12: 13/28 succeeded | profit days 11, loss days 8 | P&L Rs -1292
+
+DAILY
+
+2026-11-05 | trades 2 | day P&L Rs -184 | running total Rs -184
+  1. BUY TMPV x 179 (ORB)
+     Why: 5m close above the opening range 291.70. Stock 4.97% vs market 1.80%, Auto sector 3.24%, 62% of stocks above VWAP, relative volume 3.3x
+     Entry 09:50 at 292.44, stop 289.66
+     Exit 10:35 at 292.15: did not move in 45 minutes
+     LOSS: Rs -120 (-0.24R)
+  2. BUY ICICIBANK x 61 (ORB)
+     Why: 5m close above the opening range 1461.80. Stock 2.85% vs market 1.88%, Bank sector 2.14%, 66% of stocks above VWAP, relative volume 2.5x
+     Entry 09:55 at 1465.14, stop 1457.07
+     Exit 10:40 at 1466: did not move in 45 minutes
+     LOSS: Rs -64 (-0.129R)
+
+2026-11-06 | trades 2 | day P&L Rs 1628 | running total Rs 1444
+  1. BUY M&M x 38 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 3228.10 and closed back above it. Stock 3.67% vs market 0.22%, Auto sector 0.31%, 82% of stocks above VWAP, relative volume 2.5x
+     Entry 13:15 at 3243.97, stop 3230.98
+     Exit 14:05 at 3254.2: trailing stop after booking half
+     WIN: Rs 281 (0.569R)
+  2. BUY AXISBANK x 93 (ORB)
+     Why: 5m close above the opening range 1288.50. Stock 0.82% vs market 0.22%, Bank sector 1.48%, 82% of stocks above VWAP, relative volume 1.5x
+     Entry 13:15 at 1291.39, stop 1286.06
+     Exit 15:10 at 1318.4: 15:10 exit
+     WIN: Rs 1347 (2.718R)
+
+2026-11-09 | trades 2 | day P&L Rs -45 | running total Rs 1399
+  1. SELL GRASIM x 26 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 3184.11 and closed back below it. Stock -1.86% vs market -0.57%, Infra sector -0.83%, 38% of stocks above VWAP, relative volume 1.2x
+     Entry 10:50 at 3166.05, stop 3184.69
+     Exit 11:34 at 3168.2: trailing stop after booking half
+     WIN: Rs 107 (0.222R)
+  2. SELL HCLTECH x 87 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 1408.06 and closed back below it. Stock -2.51% vs market -0.63%, IT sector -2.22%, 34% of stocks above VWAP, relative volume 1.4x
+     Entry 13:45 at 1403.38, stop 1409.1
+     Exit 14:30 at 1403.3: did not move in 45 minutes
+     LOSS: Rs -152 (-0.305R)
+
+2026-11-11 | trades 2 | day P&L Rs 201 | running total Rs 1600
+  1. BUY AXISBANK x 54 (ORB)
+     Why: 5m close above the opening range 1338.90. Stock 2.44% vs market 1.24%, Bank sector 1.82%, 66% of stocks above VWAP, relative volume 2.0x
+     Entry 09:45 at 1343.1, stop 1333.93
+     Exit 10:30 at 1341.8: did not move in 45 minutes
+     LOSS: Rs -165 (-0.332R)
+  2. BUY INDIGO x 29 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 5659.78 and closed back above it. Stock 4.32% vs market 1.24%, Other sector 2.79%, 60% of stocks above VWAP, relative volume 2.4x
+     Entry 11:15 at 5667.7, stop 5650.7
+     Exit 11:47 at 5690.7: trailing stop after booking half
+     WIN: Rs 366 (0.743R)
+
+2026-11-12 | trades 2 | day P&L Rs -695 | running total Rs 905
+  1. BUY BAJAJFINSV x 34 (ORB)
+     Why: 5m close above the opening range 1899.90 + pulled back to VWAP 1890.81 and closed back above it. Stock 3.21% vs market 0.33%, Finance sector 2.54%, 72% of stocks above VWAP, relative volume 2.2x
+     Entry 10:20 at 1905.07, stop 1890.75
+     Exit 11:05 at 1898.3: did not move in 45 minutes
+     LOSS: Rs -314 (-0.646R)
+  2. BUY SBIN x 154 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 1074.08 and closed back above it. Stock 1.55% vs market 0.32%, Bank sector 0.93%, 62% of stocks above VWAP, relative volume 1.5x
+     Entry 10:40 at 1077.92, stop 1074.69
+     Exit 11:25 at 1076.85: did not move in 45 minutes
+     LOSS: Rs -381 (-0.765R)
+
+2026-11-13 | trades 1 | day P&L Rs -293 | running total Rs 612
+  1. SELL HINDALCO x 99 (RANGE_BREAK)
+     Why: 30 min range of 0.52% broke to a new day low. Stock -1.89% vs market -0.78%, Metal sector -1.05%, 14% of stocks above VWAP, relative volume 1.3x
+     Entry 12:15 at 945.42, stop 950.42
+     Exit 13:00 at 947.15: did not move in 45 minutes
+     LOSS: Rs -293 (-0.592R)
+
+2026-11-16 | trades 0 | day P&L Rs 0 | running total Rs 612
+  No trade: Market qualified (buy 5, sell 0 candles) but no stock passed the filters
+
+2026-11-17 | trades 2 | day P&L Rs 866 | running total Rs 1478
+  1. BUY ASIANPAINT x 26 (PREV_DAY_BREAK)
+     Why: 5m close above the previous day level 2619.40. Stock 2.16% vs market 0.43%, Consumer sector 0.64%, 66% of stocks above VWAP, relative volume 1.4x
+     Entry 09:55 at 2629.89, stop 2610.69
+     Exit 11:36 at 2658: trailing stop after booking half
+     WIN: Rs 526 (1.054R)
+  2. BUY BSE x 29 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 3962.79 and closed back above it. Stock 2.12% vs market 0.41%, BSE sector 2.12%, 60% of stocks above VWAP, relative volume 1.3x
+     Entry 11:05 at 3971.19, stop 3954.52
+     Exit 11:53 at 3988.3: trailing stop after booking half
+     WIN: Rs 340 (0.703R)
+
+2026-11-18 | trades 0 | day P&L Rs 0 | running total Rs 1478
+  No trade: Market qualified (buy 0, sell 46 candles) but no stock passed the filters
+
+2026-11-19 | trades 2 | day P&L Rs 322 | running total Rs 1800
+  1. BUY EICHERMOT x 8 (RANGE_BREAK)
+     Why: 30 min range of 0.59% broke to a new day high. Stock 3.30% vs market 0.34%, Auto sector 3.26%, 70% of stocks above VWAP, relative volume 1.4x
+     Entry 10:35 at 7956.39, stop 7895.55
+     Exit 11:17 at 8023: trailing stop after booking half
+     WIN: Rs 427 (0.877R)
+  2. BUY SBIN x 70 (RANGE_BREAK)
+     Why: 30 min range of 0.40% broke to a new day high. Stock 1.67% vs market 0.77%, Bank sector 1.02%, 84% of stocks above VWAP, relative volume 1.4x
+     Entry 13:50 at 1154.45, stop 1147.33
+     Exit 14:35 at 1154.45: did not move in 45 minutes
+     LOSS: Rs -105 (-0.21R)
+
+2026-11-20 | trades 2 | day P&L Rs 1054 | running total Rs 2854
+  1. BUY HDFCBANK x 129 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 828.85 and closed back above it. Stock 1.39% vs market 0.22%, Bank sector 0.86%, 74% of stocks above VWAP, relative volume 1.5x
+     Entry 11:55 at 833.5, stop 829.63
+     Exit 13:15 at 843.05: trailing stop after booking half
+     WIN: Rs 725 (1.455R)
+  2. BUY MAXHEALTH x 55 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 1077.34 and closed back above it. Stock 3.69% vs market 0.62%, Pharma sector 1.61%, 92% of stocks above VWAP, relative volume 3.8x
+     Entry 12:35 at 1079.42, stop 1070.46
+     Exit 13:45 at 1085.25: trailing stop after booking half
+     WIN: Rs 329 (0.668R)
+
+2026-11-23 | trades 2 | day P&L Rs 748 | running total Rs 3602
+  1. SELL TATASTEEL x 382 (ORB)
+     Why: 5m close below the opening range 169.56. Stock -4.76% vs market -0.22%, Metal sector -2.56%, 22% of stocks above VWAP, relative volume 7.2x
+     Entry 09:45 at 169.48, stop 170.79
+     Exit 10:14 at 168.4: trailing stop after booking half
+     WIN: Rs 372 (0.745R)
+  2. SELL KOTAKBANK x 199 (ORB)
+     Why: 5m close below the opening range 510.05. Stock -1.20% vs market -0.28%, Bank sector -1.61%, 22% of stocks above VWAP, relative volume 1.7x
+     Entry 09:50 at 509.35, stop 511.86
+     Exit 10:40 at 506.75: trailing stop after booking half
+     WIN: Rs 376 (0.754R)
+
+2026-11-25 | trades 2 | day P&L Rs -25 | running total Rs 3577
+  1. BUY ICICIBANK x 41 (PREV_DAY_BREAK)
+     Why: 5m close above the previous day level 1644.80. Stock 3.81% vs market 1.21%, Bank sector 2.39%, 66% of stocks above VWAP, relative volume 1.5x
+     Entry 09:55 at 1646.39, stop 1634.38
+     Exit 10:40 at 1649: did not move in 45 minutes
+     WIN: Rs 19 (0.039R)
+  2. BUY TATACONSUM x 50 (ORB)
+     Why: 5m close above the opening range 1169.90. Stock 3.71% vs market 1.21%, Consumer sector 1.57%, 66% of stocks above VWAP, relative volume 5.6x
+     Entry 09:55 at 1175.35, stop 1165.42
+     Exit 10:40 at 1176: did not move in 45 minutes
+     LOSS: Rs -44 (-0.089R)
+
+2026-11-26 | trades 2 | day P&L Rs 193 | running total Rs 3770
+  1. SELL NESTLEIND x 57 (ORB)
+     Why: 5m close below the opening range 1337.00. Stock -1.77% vs market -0.19%, Consumer sector -0.87%, 36% of stocks above VWAP, relative volume 1.9x
+     Entry 09:35 at 1333.6, stop 1342.37
+     Exit 13:45 at 1327.4: trailing stop after booking half
+     WIN: Rs 328 (0.656R)
+  2. BUY TATASTEEL x 423 (ORB)
+     Why: 5m close above the opening range 162.30. Stock 2.00% vs market 0.19%, Metal sector 1.32%, 74% of stocks above VWAP, relative volume 1.6x
+     Entry 10:30 at 162.54, stop 161.36
+     Exit 11:15 at 162.43: did not move in 45 minutes
+     LOSS: Rs -135 (-0.271R)
+
+2026-11-27 | trades 2 | day P&L Rs -149 | running total Rs 3621
+  1. SELL SHRIRAMFIN x 167 (ORB)
+     Why: 5m close below the opening range 929.00. Stock -3.49% vs market -0.28%, Finance sector -0.85%, 18% of stocks above VWAP, relative volume 3.2x
+     Entry 10:45 at 928.22, stop 931.22
+     Exit 11:03 at 926.3: trailing stop after booking half
+     WIN: Rs 209 (0.418R)
+  2. SELL HCLTECH x 57 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 1437.98 and closed back below it. Stock -2.70% vs market -0.50%, IT sector -2.07%, 14% of stocks above VWAP, relative volume 1.2x
+     Entry 11:05 at 1428.57, stop 1437.22
+     Exit 11:50 at 1433: did not move in 45 minutes
+     LOSS: Rs -358 (-0.727R)
+
+2026-11-30 | trades 2 | day P&L Rs -411 | running total Rs 3210
+  1. BUY SBILIFE x 49 (ORB)
+     Why: 5m close above the opening range 1875.80 + 30 min range of 0.37% broke to a new day high. Stock 1.24% vs market 0.69%, Finance sector 1.25%, 62% of stocks above VWAP, relative volume 2.0x
+     Entry 10:30 at 1879.56, stop 1869.36
+     Exit 11:15 at 1876.3: did not move in 45 minutes
+     LOSS: Rs -280 (-0.559R)
+  2. BUY BEL x 122 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 415.08 and closed back above it. Stock 1.81% vs market 0.77%, Infra sector 1.35%, 62% of stocks above VWAP, relative volume 1.8x
+     Entry 11:00 at 419.03, stop 414.94
+     Exit 11:45 at 418.5: did not move in 45 minutes
+     LOSS: Rs -131 (-0.262R)
+
+2026-12-01 | trades 2 | day P&L Rs 117 | running total Rs 3327
+  1. SELL NTPC x 509 (ORB)
+     Why: 5m close below the opening range 327.80. Stock -2.37% vs market -0.25%, Energy sector -0.85%, 38% of stocks above VWAP, relative volume 3.0x
+     Entry 09:55 at 327.3, stop 328.28
+     Exit 10:40 at 326: trailing stop after booking half
+     WIN: Rs 365 (0.73R)
+  2. SELL BHARTIARTL x 35 (ORB)
+     Why: 5m close below the opening range 2112.50. Stock -1.75% vs market -0.25%, Other sector -0.48%, 38% of stocks above VWAP, relative volume 1.7x
+     Entry 09:55 at 2108.17, stop 2122.26
+     Exit 10:40 at 2112.5: did not move in 45 minutes
+     LOSS: Rs -248 (-0.502R)
+
+2026-12-02 | trades 1 | day P&L Rs 355 | running total Rs 3682
+  1. SELL BHARTIARTL x 53 (RANGE_BREAK)
+     Why: 30 min range of 0.31% broke to a new day low. Stock -1.79% vs market -1.00%, Other sector -1.93%, 34% of stocks above VWAP, relative volume 1.3x
+     Entry 10:35 at 2059.18, stop 2068.53
+     Exit 15:10 at 2049.8: 15:10 exit
+     WIN: Rs 355 (0.716R)
+
+2026-12-03 | trades 2 | day P&L Rs -536 | running total Rs 3146
+  1. SELL BHARTIARTL x 44 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 2033.93 and closed back below it. Stock -1.26% vs market -0.34%, Other sector -0.86%, 16% of stocks above VWAP, relative volume 1.4x
+     Entry 10:45 at 2023.79, stop 2035.12
+     Exit 11:30 at 2029.6: did not move in 45 minutes
+     LOSS: Rs -371 (-0.745R)
+  2. SELL RELIANCE x 56 (PREV_DAY_BREAK)
+     Why: 5m close below the previous day level 1340.00 + 30 min range of 0.45% broke to a new day low + pulled back to VWAP 1346.61 and closed back below it. Stock -0.84% vs market -0.19%, Energy sector -0.19%, 32% of stocks above VWAP, relative volume 1.4x
+     Entry 11:35 at 1337.9, stop 1346.67
+     Exit 12:20 at 1339.1: did not move in 45 minutes
+     LOSS: Rs -165 (-0.335R)
+
+2026-12-04 | trades 2 | day P&L Rs -664 | running total Rs 2482
+  1. SELL DRREDDY x 74 (ORB)
+     Why: 5m close below the opening range 1387.00. Stock -1.44% vs market -0.57%, Pharma sector -0.89%, 4% of stocks above VWAP, relative volume 1.5x
+     Entry 10:05 at 1384.78, stop 1391.5
+     Exit 10:14 at 1391.5: stop loss hit
+     LOSS: Rs -630 (-1.269R)
+  2. SELL NTPC x 292 (PREV_DAY_BREAK)
+     Why: 5m close below the previous day level 323.10 + pulled back to VWAP 324.43 and closed back below it. Stock -1.09% vs market -0.21%, Energy sector -0.47%, 28% of stocks above VWAP, relative volume 1.3x
+     Entry 11:50 at 322.8, stop 324.51
+     Exit 12:35 at 322.5: did not move in 45 minutes
+     LOSS: Rs -34 (-0.068R)
+
+2026-12-07 | trades 1 | day P&L Rs 371 | running total Rs 2853
+  1. BUY INFY x 51 (ORB)
+     Why: 5m close above the opening range 1209.80. Stock 3.42% vs market 0.57%, IT sector 2.96%, 68% of stocks above VWAP, relative volume 1.8x
+     Entry 09:45 at 1211.76, stop 1202
+     Exit 13:16 at 1219.7: trailing stop after booking half
+     WIN: Rs 371 (0.745R)
+
+2026-12-08 | trades 1 | day P&L Rs -554 | running total Rs 2299
+  1. BUY ASIANPAINT x 20 (ORB)
+     Why: 5m close above the opening range 2614.70. Stock 2.74% vs market 0.52%, Consumer sector 1.26%, 62% of stocks above VWAP, relative volume 1.5x
+     Entry 10:15 at 2623.39, stop 2599.1
+     Exit 12:46 at 2599.1: stop loss hit
+     LOSS: Rs -554 (-1.14R)
+
+2026-12-09 | trades 1 | day P&L Rs -584 | running total Rs 1715
+  1. BUY LT x 19 (PREV_DAY_BREAK)
+     Why: 5m close above the previous day level 4195.00. Stock 1.00% vs market 0.30%, Infra sector 0.55%, 62% of stocks above VWAP, relative volume 3.0x
+     Entry 09:40 at 4205.66, stop 4180.41
+     Exit 10:22 at 4180.41: stop loss hit
+     LOSS: Rs -584 (-1.216R)
+
+2026-12-10 | trades 1 | day P&L Rs 181 | running total Rs 1896
+  1. SELL POWERGRID x 628 (ORB)
+     Why: 5m close below the opening range 265.30 + pulled back to VWAP 265.65 and closed back below it. Stock -0.80% vs market -0.20%, Energy sector -0.52%, 26% of stocks above VWAP, relative volume 2.0x
+     Entry 12:30 at 265.17, stop 265.97
+     Exit 13:13 at 264.7: trailing stop after booking half
+     WIN: Rs 181 (0.363R)
+
+2026-12-11 | trades 2 | day P&L Rs -839 | running total Rs 1057
+  1. SELL ADANIENT x 67 (RANGE_BREAK)
+     Why: 30 min range of 0.30% broke to a new day low. Stock -2.27% vs market -0.25%, Infra sector -0.99%, 28% of stocks above VWAP, relative volume 1.5x
+     Entry 11:15 at 2458.06, stop 2465.44
+     Exit 11:45 at 2465.44: stop loss hit
+     LOSS: Rs -708 (-1.434R)
+  2. BUY COALINDIA x 310 (ORB)
+     Why: 5m close above the opening range 389.65 + pulled back to VWAP 389.08 and closed back above it. Stock 0.98% vs market 0.17%, Energy sector 0.68%, 70% of stocks above VWAP, relative volume 1.6x
+     Entry 12:25 at 389.97, stop 388.36
+     Exit 13:10 at 390.05: did not move in 45 minutes
+     LOSS: Rs -131 (-0.263R)
+
+2026-12-14 | trades 1 | day P&L Rs -717 | running total Rs 340
+  1. SELL SBIN x 149 (PREV_DAY_BREAK)
+     Why: 5m close below the previous day level 1119.20. Stock -1.80% vs market -0.21%, Bank sector -0.77%, 24% of stocks above VWAP, relative volume 1.5x
+     Entry 12:10 at 1118.26, stop 1121.62
+     Exit 13:45 at 1121.62: stop loss hit
+     LOSS: Rs -717 (-1.434R)
+
+2026-12-15 | trades 1 | day P&L Rs -698 | running total Rs -358
+  1. BUY APOLLOHOSP x 17 (ORB)
+     Why: 5m close above the opening range 9549.50 + pulled back to VWAP 9548.67 and closed back above it. Stock 1.49% vs market 0.56%, Pharma sector 0.81%, 80% of stocks above VWAP, relative volume 2.2x
+     Entry 13:25 at 9555.87, stop 9527.2
+     Exit 14:51 at 9527.2: stop loss hit
+     LOSS: Rs -698 (-1.433R)
+
+2026-12-16 | trades 1 | day P&L Rs 636 | running total Rs 278
+  1. SELL SBIN x 104 (RANGE_BREAK)
+     Why: 30 min range of 0.39% broke to a new day low. Stock -2.89% vs market -0.53%, Bank sector -1.09%, 38% of stocks above VWAP, relative volume 2.2x
+     Entry 11:50 at 1088.27, stop 1093.05
+     Exit 13:00 at 1078: trailing stop after booking half
+     WIN: Rs 636 (1.28R)
+
+2026-12-17 | trades 1 | day P&L Rs 220 | running total Rs 498
+  1. SELL ITC x 296 (ORB)
+     Why: 5m close below the opening range 294.70. Stock -1.28% vs market -0.65%, Consumer sector -0.89%, 26% of stocks above VWAP, relative volume 1.5x
+     Entry 09:45 at 294.11, stop 295.8
+     Exit 10:17 at 293.55: trailing stop after booking half
+     WIN: Rs 220 (0.44R)
+
+2026-12-18 | trades 1 | day P&L Rs 272 | running total Rs 770
+  1. BUY HINDALCO x 133 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 930.13 and closed back above it. Stock 1.80% vs market 0.46%, Metal sector 0.63%, 72% of stocks above VWAP, relative volume 1.2x
+     Entry 13:40 at 934.78, stop 931.03
+     Exit 14:40 at 937.55: trailing stop after booking half
+     WIN: Rs 272 (0.545R)
+
+2026-12-21 | trades 2 | day P&L Rs 553 | running total Rs 1323
+  1. SELL TATACONSUM x 97 (ORB)
+     Why: 5m close below the opening range 1155.70. Stock -1.44% vs market -0.81%, Consumer sector -1.26%, 30% of stocks above VWAP, relative volume 1.6x
+     Entry 09:45 at 1152.35, stop 1157.48
+     Exit 10:30 at 1148.8: trailing stop after booking half
+     WIN: Rs 276 (0.555R)
+  2. SELL CIPLA x 57 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 1565.37 and closed back below it. Stock -1.43% vs market -1.01%, Pharma sector -1.44%, 16% of stocks above VWAP, relative volume 1.5x
+     Entry 10:15 at 1560.43, stop 1569.08
+     Exit 10:58 at 1555.3: trailing stop after booking half
+     WIN: Rs 277 (0.562R)
+
+2026-12-22 | trades 2 | day P&L Rs 876 | running total Rs 2199
+  1. SELL JIOFIN x 402 (ORB)
+     Why: 5m close below the opening range 203.50. Stock -1.00% vs market -0.38%, Finance sector -0.69%, 26% of stocks above VWAP, relative volume 2.0x
+     Entry 09:40 at 203.14, stop 204.38
+     Exit 12:30 at 200.97: trailing stop after booking half
+     WIN: Rs 580 (1.16R)
+  2. SELL BHARTIARTL x 64 (RANGE_BREAK)
+     Why: 30 min range of 0.24% broke to a new day low. Stock -1.17% vs market -0.56%, Other sector -0.96%, 28% of stocks above VWAP, relative volume 1.3x
+     Entry 10:45 at 1986, stop 1993.7
+     Exit 11:44 at 1979.3: trailing stop after booking half
+     WIN: Rs 296 (0.6R)
+
+2026-12-23 | trades 2 | day P&L Rs 263 | running total Rs 2462
+  1. SELL INDIGO x 10 (ORB)
+     Why: 5m close below the opening range 5351.00. Stock -2.16% vs market -0.22%, Other sector -1.20%, 22% of stocks above VWAP, relative volume 1.6x
+     Entry 09:35 at 5339.4, stop 5388.69
+     Exit 10:20 at 5333: did not move in 45 minutes
+     LOSS: Rs -5 (-0.011R)
+  2. SELL MARUTI x 5 (RANGE_BREAK)
+     Why: 30 min range of 0.52% broke to a new day low. Stock -1.47% vs market -0.18%, Auto sector -0.21%, 34% of stocks above VWAP, relative volume 1.4x
+     Entry 10:20 at 13395.98, stop 13492.74
+     Exit 15:10 at 13325: 15:10 exit
+     WIN: Rs 268 (0.554R)
+
+2026-12-24 | trades 2 | day P&L Rs -583 | running total Rs 1879
+  1. SELL ITC x 295 (VWAP_PULLBACK)
+     Why: pulled back to VWAP 300.32 and closed back below it. Stock -1.17% vs market -0.29%, Consumer sector -0.87%, 12% of stocks above VWAP, relative volume 1.9x
+     Entry 10:20 at 298.86, stop 300.55
+     Exit 11:05 at 300: did not move in 45 minutes
+     LOSS: Rs -451 (-0.905R)
+  2. SELL BHARTIARTL x 78 (RANGE_BREAK)
+     Why: 30 min range of 0.18% broke to a new day low. Stock -2.74% vs market -0.27%, Other sector -0.57%, 30% of stocks above VWAP, relative volume 1.9x
+     Entry 11:20 at 1933.62, stop 1939.97
+     Exit 12:05 at 1932.8: did not move in 45 minutes
+     LOSS: Rs -132 (-0.267R)
+
+2026-12-28 | trades 2 | day P&L Rs 39 | running total Rs 1918
+  1. BUY ADANIPORTS x 41 (ORB)
+     Why: 5m close above the opening range 1825.10. Stock 1.53% vs market 0.21%, Infra sector 0.27%, 88% of stocks above VWAP, relative volume 2.1x
+     Entry 11:00 at 1828.55, stop 1816.39
+     Exit 11:45 at 1823.8: did not move in 45 minutes
+     LOSS: Rs -292 (-0.586R)
+  2. BUY DRREDDY x 50 (ORB)
+     Why: 5m close above the opening range 1350.90 + 5m close above the previous day level 1350.80 + pulled back to VWAP 1347.38 and closed back above it. Stock 1.56% vs market 0.24%, Pharma sector 0.88%, 90% of stocks above VWAP, relative volume 4.1x
+     Entry 11:05 at 1354.31, stop 1344.43
+     Exit 11:33 at 1361.2: trailing stop after booking half
+     WIN: Rs 331 (0.67R)

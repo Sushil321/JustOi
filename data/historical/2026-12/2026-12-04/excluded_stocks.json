@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "count": 2,
+  "excluded": [
+    {
+      "symbol": "AMBUJACEM",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "reason": "banned_on_date"
+    }
+  ]
+}

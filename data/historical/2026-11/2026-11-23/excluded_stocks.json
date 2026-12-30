@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-23",
+  "count": 5,
+  "excluded": [
+    {
+      "symbol": "MANAPPURAM",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "reason": "futures_key_unresolved: No expired contract key for expiry 2026-12-29"
+    },
+    {
+      "symbol": "CAMS",
+      "reason": "futures_key_unresolved: No expired contract key for expiry 2026-12-29"
+    },
+    {
+      "symbol": "DIXON",
+      "reason": "futures_key_unresolved: No expired contract key for expiry 2026-12-29"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "reason": "futures_key_unresolved: No expired contract key for expiry 2026-12-29"
+    }
+  ]
+}

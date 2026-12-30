@@ -1,0 +1,60 @@
+export const MOVERS_COLUMNS = [
+  {
+    key: "symbol",
+    label: "Symbol",
+    sortable: true,
+    filterable: false,
+    align: "left",
+  },
+  {
+    key: "price",
+    label: "Price",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  {
+    key: "price_change_pct",
+    label: "Price %",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  { key: "oi", label: "OI", sortable: true, filterable: true, align: "right" },
+  {
+    key: "oi_change_pct",
+    label: "OI %",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  {
+    key: "build",
+    label: "Build",
+    sortable: true,
+    filterable: false,
+    align: "center",
+  },
+  {
+    key: "volume",
+    label: "Volume",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  {
+    key: "volume_change_pct",
+    label: "Vol %",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  {
+    key: "rvol_20d",
+    label: "RVOL 20D",
+    sortable: true,
+    filterable: true,
+    align: "right",
+  },
+  
+];

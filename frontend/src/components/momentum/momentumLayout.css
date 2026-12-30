@@ -1,0 +1,27 @@
+/* Use the full screen width for Momentum Gainers */
+.momentum-full {
+  box-sizing: border-box;
+  width: calc(100vw - 40px);
+  margin-left: calc(50% - 50vw + 12px);
+}
+
+/* Replay bar sits below the filters instead of the screen bottom */
+.momentum-replay {
+  margin: 8px 0 12px;
+}
+.momentum-replay > * {
+  position: static !important;
+}
+
+/* The table scrolls inside its own box, both ways */
+.momentum-full .momentum-table-wrap {
+  overflow: auto;
+  min-height: 420px; /* room for the filter popup */
+  max-height: 70vh;
+}
+.momentum-full .momentum-table-wrap thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: #fdf8e6;
+}

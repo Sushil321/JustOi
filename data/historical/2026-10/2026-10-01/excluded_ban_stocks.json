@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-01",
+  "count": 2,
+  "excluded": [
+    {
+      "symbol": "BANDHANBNK",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "SAIL",
+      "reason": "banned_on_date"
+    }
+  ]
+}

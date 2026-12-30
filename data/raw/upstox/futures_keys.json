@@ -1,0 +1,2570 @@
+{
+  "360ONE|2026-10-27": {
+    "futures_key": "NSE_FO|48706|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ABB|2026-10-27": {
+    "futures_key": "NSE_FO|48707|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ABCAPITAL|2026-10-27": {
+    "futures_key": "NSE_FO|48708|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENSOL|2026-10-27": {
+    "futures_key": "NSE_FO|48710|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENT|2026-10-27": {
+    "futures_key": "NSE_FO|48711|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIGREEN|2026-10-27": {
+    "futures_key": "NSE_FO|48712|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPORTS|2026-10-27": {
+    "futures_key": "NSE_FO|48718|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPOWER|2026-10-27": {
+    "futures_key": "NSE_FO|48720|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ALKEM|2026-10-27": {
+    "futures_key": "NSE_FO|48722|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "AMBER|2026-10-27": {
+    "futures_key": "NSE_FO|48723|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ANANDRATHI|2026-10-27": {
+    "futures_key": "NSE_FO|58889|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ANGELONE|2026-10-27": {
+    "futures_key": "NSE_FO|48726|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "APLAPOLLO|2026-10-27": {
+    "futures_key": "NSE_FO|48727|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "APOLLOHOSP|2026-10-27": {
+    "futures_key": "NSE_FO|48730|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ASHOKLEY|2026-10-27": {
+    "futures_key": "NSE_FO|48731|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ASIANPAINT|2026-10-27": {
+    "futures_key": "NSE_FO|48732|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ASTRAL|2026-10-27": {
+    "futures_key": "NSE_FO|48733|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ATHERENERG|2026-10-27": {
+    "futures_key": "NSE_FO|61496|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "AUBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48734|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "AUROPHARMA|2026-10-27": {
+    "futures_key": "NSE_FO|48735|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "AXISBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48736|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJ-AUTO|2026-10-27": {
+    "futures_key": "NSE_FO|48737|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJFINSV|2026-10-27": {
+    "futures_key": "NSE_FO|48738|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJHLDNG|2026-10-27": {
+    "futures_key": "NSE_FO|48739|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BAJFINANCE|2026-10-27": {
+    "futures_key": "NSE_FO|48740|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BANKBARODA|2026-10-27": {
+    "futures_key": "NSE_FO|48742|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BANKINDIA|2026-10-27": {
+    "futures_key": "NSE_FO|48745|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BDL|2026-10-27": {
+    "futures_key": "NSE_FO|48751|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BEL|2026-10-27": {
+    "futures_key": "NSE_FO|48756|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BHARATFORG|2026-10-27": {
+    "futures_key": "NSE_FO|48757|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BHARTIARTL|2026-10-27": {
+    "futures_key": "NSE_FO|48758|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BHEL|2026-10-27": {
+    "futures_key": "NSE_FO|48764|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BIOCON|2026-10-27": {
+    "futures_key": "NSE_FO|48771|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BLUESTARCO|2026-10-27": {
+    "futures_key": "NSE_FO|48772|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BPCL|2026-10-27": {
+    "futures_key": "NSE_FO|48774|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BRITANNIA|2026-10-27": {
+    "futures_key": "NSE_FO|48775|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "BSE|2026-10-27": {
+    "futures_key": "NSE_FO|48776|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CAMS|2026-10-27": {
+    "futures_key": "NSE_FO|48777|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CANBK|2026-10-27": {
+    "futures_key": "NSE_FO|48778|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CDSL|2026-10-27": {
+    "futures_key": "NSE_FO|48779|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CGPOWER|2026-10-27": {
+    "futures_key": "NSE_FO|48780|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CHOLAFIN|2026-10-27": {
+    "futures_key": "NSE_FO|48781|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CIPLA|2026-10-27": {
+    "futures_key": "NSE_FO|48796|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "COALINDIA|2026-10-27": {
+    "futures_key": "NSE_FO|48797|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "COCHINSHIP|2026-10-27": {
+    "futures_key": "NSE_FO|48798|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "COFORGE|2026-10-27": {
+    "futures_key": "NSE_FO|48800|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "COLPAL|2026-10-27": {
+    "futures_key": "NSE_FO|48804|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CONCOR|2026-10-27": {
+    "futures_key": "NSE_FO|48808|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CROMPTON|2026-10-27": {
+    "futures_key": "NSE_FO|48815|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "CUMMINSIND|2026-10-27": {
+    "futures_key": "NSE_FO|48816|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DABUR|2026-10-27": {
+    "futures_key": "NSE_FO|48827|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DELHIVERY|2026-10-27": {
+    "futures_key": "NSE_FO|48830|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DIVISLAB|2026-10-27": {
+    "futures_key": "NSE_FO|48831|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DIXON|2026-10-27": {
+    "futures_key": "NSE_FO|48832|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DLF|2026-10-27": {
+    "futures_key": "NSE_FO|48833|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DMART|2026-10-27": {
+    "futures_key": "NSE_FO|48834|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "DRREDDY|2026-10-27": {
+    "futures_key": "NSE_FO|48835|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "EICHERMOT|2026-10-27": {
+    "futures_key": "NSE_FO|48836|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ENRIN|2026-10-27": {
+    "futures_key": "NSE_FO|58955|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ETERNAL|2026-10-27": {
+    "futures_key": "NSE_FO|48838|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "FEDERALBNK|2026-10-27": {
+    "futures_key": "NSE_FO|48839|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "FORCEMOT|2026-10-27": {
+    "futures_key": "NSE_FO|48843|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "FORTIS|2026-10-27": {
+    "futures_key": "NSE_FO|48845|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GAIL|2026-10-27": {
+    "futures_key": "NSE_FO|48847|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GLENMARK|2026-10-27": {
+    "futures_key": "NSE_FO|48848|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GMRAIRPORT|2026-10-27": {
+    "futures_key": "NSE_FO|48849|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GODFRYPHLP|2026-10-27": {
+    "futures_key": "NSE_FO|48852|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJCP|2026-10-27": {
+    "futures_key": "NSE_FO|48853|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJPROP|2026-10-27": {
+    "futures_key": "NSE_FO|48854|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GRASIM|2026-10-27": {
+    "futures_key": "NSE_FO|48855|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "GVT&D|2026-10-27": {
+    "futures_key": "NSE_FO|48856|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HAL|2026-10-27": {
+    "futures_key": "NSE_FO|48857|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HAVELLS|2026-10-27": {
+    "futures_key": "NSE_FO|48859|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HCLTECH|2026-10-27": {
+    "futures_key": "NSE_FO|48860|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCAMC|2026-10-27": {
+    "futures_key": "NSE_FO|48861|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48864|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCLIFE|2026-10-27": {
+    "futures_key": "NSE_FO|48865|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HEROMOTOCO|2026-10-27": {
+    "futures_key": "NSE_FO|48866|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HINDALCO|2026-10-27": {
+    "futures_key": "NSE_FO|48867|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HINDPETRO|2026-10-27": {
+    "futures_key": "NSE_FO|48868|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HINDUNILVR|2026-10-27": {
+    "futures_key": "NSE_FO|48869|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HINDZINC|2026-10-27": {
+    "futures_key": "NSE_FO|48870|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "HYUNDAI|2026-10-27": {
+    "futures_key": "NSE_FO|48871|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48874|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIGI|2026-10-27": {
+    "futures_key": "NSE_FO|48875|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIPRULI|2026-10-27": {
+    "futures_key": "NSE_FO|48876|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IDEA|2026-10-27": {
+    "futures_key": "NSE_FO|48877|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IDFCFIRSTB|2026-10-27": {
+    "futures_key": "NSE_FO|48878|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IEX|2026-10-27": {
+    "futures_key": "NSE_FO|48879|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INDHOTEL|2026-10-27": {
+    "futures_key": "NSE_FO|48880|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INDIANB|2026-10-27": {
+    "futures_key": "NSE_FO|48881|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INDIGO|2026-10-27": {
+    "futures_key": "NSE_FO|48882|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSINDBK|2026-10-27": {
+    "futures_key": "NSE_FO|48883|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSTOWER|2026-10-27": {
+    "futures_key": "NSE_FO|48884|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INFY|2026-10-27": {
+    "futures_key": "NSE_FO|48886|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "INOXWIND|2026-10-27": {
+    "futures_key": "NSE_FO|48892|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IOC|2026-10-27": {
+    "futures_key": "NSE_FO|48893|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IREDA|2026-10-27": {
+    "futures_key": "NSE_FO|48894|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "IRFC|2026-10-27": {
+    "futures_key": "NSE_FO|48895|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ITC|2026-10-27": {
+    "futures_key": "NSE_FO|48896|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "JINDALSTEL|2026-10-27": {
+    "futures_key": "NSE_FO|48897|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "JIOFIN|2026-10-27": {
+    "futures_key": "NSE_FO|48898|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "JSWENERGY|2026-10-27": {
+    "futures_key": "NSE_FO|48899|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "JSWSTEEL|2026-10-27": {
+    "futures_key": "NSE_FO|48900|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "JUBLFOOD|2026-10-27": {
+    "futures_key": "NSE_FO|48901|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KALYANKJIL|2026-10-27": {
+    "futures_key": "NSE_FO|48902|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KAYNES|2026-10-27": {
+    "futures_key": "NSE_FO|48903|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KEI|2026-10-27": {
+    "futures_key": "NSE_FO|48904|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KFINTECH|2026-10-27": {
+    "futures_key": "NSE_FO|48905|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KOTAKBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48906|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "KPITTECH|2026-10-27": {
+    "futures_key": "NSE_FO|48907|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LAURUSLABS|2026-10-27": {
+    "futures_key": "NSE_FO|48914|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LICHSGFIN|2026-10-27": {
+    "futures_key": "NSE_FO|48915|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LICI|2026-10-27": {
+    "futures_key": "NSE_FO|48916|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LODHA|2026-10-27": {
+    "futures_key": "NSE_FO|48917|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LT|2026-10-27": {
+    "futures_key": "NSE_FO|48920|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LTF|2026-10-27": {
+    "futures_key": "NSE_FO|48921|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LTM|2026-10-27": {
+    "futures_key": "NSE_FO|48922|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "LUPIN|2026-10-27": {
+    "futures_key": "NSE_FO|48923|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "M&M|2026-10-27": {
+    "futures_key": "NSE_FO|48924|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MAHABANK|2026-10-27": {
+    "futures_key": "NSE_FO|61639|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MANAPPURAM|2026-10-27": {
+    "futures_key": "NSE_FO|48925|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MANKIND|2026-10-27": {
+    "futures_key": "NSE_FO|48926|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MARICO|2026-10-27": {
+    "futures_key": "NSE_FO|48927|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MARUTI|2026-10-27": {
+    "futures_key": "NSE_FO|48928|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MAXHEALTH|2026-10-27": {
+    "futures_key": "NSE_FO|48929|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MAZDOCK|2026-10-27": {
+    "futures_key": "NSE_FO|48936|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MCX|2026-10-27": {
+    "futures_key": "NSE_FO|48937|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MFSL|2026-10-27": {
+    "futures_key": "NSE_FO|48938|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MOTHERSON|2026-10-27": {
+    "futures_key": "NSE_FO|48939|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MOTILALOFS|2026-10-27": {
+    "futures_key": "NSE_FO|48940|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MPHASIS|2026-10-27": {
+    "futures_key": "NSE_FO|48941|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "MUTHOOTFIN|2026-10-27": {
+    "futures_key": "NSE_FO|48942|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NAM-INDIA|2026-10-27": {
+    "futures_key": "NSE_FO|48943|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NATIONALUM|2026-10-27": {
+    "futures_key": "NSE_FO|48944|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NAUKRI|2026-10-27": {
+    "futures_key": "NSE_FO|48945|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NBCC|2026-10-27": {
+    "futures_key": "NSE_FO|48946|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NESTLEIND|2026-10-27": {
+    "futures_key": "NSE_FO|48947|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NHPC|2026-10-27": {
+    "futures_key": "NSE_FO|48950|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NMDC|2026-10-27": {
+    "futures_key": "NSE_FO|48951|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NTPC|2026-10-27": {
+    "futures_key": "NSE_FO|48954|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "NYKAA|2026-10-27": {
+    "futures_key": "NSE_FO|48955|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "OBEROIRLTY|2026-10-27": {
+    "futures_key": "NSE_FO|48958|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "OFSS|2026-10-27": {
+    "futures_key": "NSE_FO|48959|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "OIL|2026-10-27": {
+    "futures_key": "NSE_FO|48960|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ONGC|2026-10-27": {
+    "futures_key": "NSE_FO|48961|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PAGEIND|2026-10-27": {
+    "futures_key": "NSE_FO|48962|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PATANJALI|2026-10-27": {
+    "futures_key": "NSE_FO|48963|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PAYTM|2026-10-27": {
+    "futures_key": "NSE_FO|48964|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PERSISTENT|2026-10-27": {
+    "futures_key": "NSE_FO|48965|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PETRONET|2026-10-27": {
+    "futures_key": "NSE_FO|48968|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PFC|2026-10-27": {
+    "futures_key": "NSE_FO|48969|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PGEL|2026-10-27": {
+    "futures_key": "NSE_FO|48970|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PHOENIXLTD|2026-10-27": {
+    "futures_key": "NSE_FO|48971|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PIDILITIND|2026-10-27": {
+    "futures_key": "NSE_FO|48972|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PIIND|2026-10-27": {
+    "futures_key": "NSE_FO|48973|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PNB|2026-10-27": {
+    "futures_key": "NSE_FO|48974|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PNBHOUSING|2026-10-27": {
+    "futures_key": "NSE_FO|48975|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "POLICYBZR|2026-10-27": {
+    "futures_key": "NSE_FO|48978|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "POLYCAB|2026-10-27": {
+    "futures_key": "NSE_FO|48979|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "POWERGRID|2026-10-27": {
+    "futures_key": "NSE_FO|48980|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "POWERINDIA|2026-10-27": {
+    "futures_key": "NSE_FO|48981|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PREMIERENE|2026-10-27": {
+    "futures_key": "NSE_FO|48982|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "PRESTIGE|2026-10-27": {
+    "futures_key": "NSE_FO|48983|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "RADICO|2026-10-27": {
+    "futures_key": "NSE_FO|48984|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "RBLBANK|2026-10-27": {
+    "futures_key": "NSE_FO|48985|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "RECLTD|2026-10-27": {
+    "futures_key": "NSE_FO|48986|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "RELIANCE|2026-10-27": {
+    "futures_key": "NSE_FO|48987|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "RVNL|2026-10-27": {
+    "futures_key": "NSE_FO|48988|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SAGILITY|2026-10-27": {
+    "futures_key": "NSE_FO|61700|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SBICARD|2026-10-27": {
+    "futures_key": "NSE_FO|48992|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SBILIFE|2026-10-27": {
+    "futures_key": "NSE_FO|48993|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SBIN|2026-10-27": {
+    "futures_key": "NSE_FO|48994|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SHREECEM|2026-10-27": {
+    "futures_key": "NSE_FO|48995|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SHRIRAMFIN|2026-10-27": {
+    "futures_key": "NSE_FO|48998|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SIEMENS|2026-10-27": {
+    "futures_key": "NSE_FO|48999|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SOLARINDS|2026-10-27": {
+    "futures_key": "NSE_FO|49000|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SONACOMS|2026-10-27": {
+    "futures_key": "NSE_FO|49001|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SRF|2026-10-27": {
+    "futures_key": "NSE_FO|49002|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SUNPHARMA|2026-10-27": {
+    "futures_key": "NSE_FO|49003|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SUPREMEIND|2026-10-27": {
+    "futures_key": "NSE_FO|49004|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SUZLON|2026-10-27": {
+    "futures_key": "NSE_FO|49005|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "SWIGGY|2026-10-27": {
+    "futures_key": "NSE_FO|49008|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TATACONSUM|2026-10-27": {
+    "futures_key": "NSE_FO|49009|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TATAELXSI|2026-10-27": {
+    "futures_key": "NSE_FO|49010|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TATAPOWER|2026-10-27": {
+    "futures_key": "NSE_FO|49011|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TATASTEEL|2026-10-27": {
+    "futures_key": "NSE_FO|49012|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TCS|2026-10-27": {
+    "futures_key": "NSE_FO|49013|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TECHM|2026-10-27": {
+    "futures_key": "NSE_FO|49014|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TIINDIA|2026-10-27": {
+    "futures_key": "NSE_FO|49015|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TITAN|2026-10-27": {
+    "futures_key": "NSE_FO|49018|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TMPV|2026-10-27": {
+    "futures_key": "NSE_FO|49019|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TORNTPHARM|2026-10-27": {
+    "futures_key": "NSE_FO|49020|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TRENT|2026-10-27": {
+    "futures_key": "NSE_FO|49021|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "TVSMOTOR|2026-10-27": {
+    "futures_key": "NSE_FO|49022|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "UJJIVANSFB|2026-10-27": {
+    "futures_key": "NSE_FO|59140|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ULTRACEMCO|2026-10-27": {
+    "futures_key": "NSE_FO|49023|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "UNIONBANK|2026-10-27": {
+    "futures_key": "NSE_FO|49024|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "UNITDSPR|2026-10-27": {
+    "futures_key": "NSE_FO|49025|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "UNOMINDA|2026-10-27": {
+    "futures_key": "NSE_FO|49026|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "UPL|2026-10-27": {
+    "futures_key": "NSE_FO|49027|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "VBL|2026-10-27": {
+    "futures_key": "NSE_FO|49028|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "VEDL|2026-10-27": {
+    "futures_key": "NSE_FO|49029|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "VMM|2026-10-27": {
+    "futures_key": "NSE_FO|49030|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "VOLTAS|2026-10-27": {
+    "futures_key": "NSE_FO|49031|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "WAAREEENER|2026-10-27": {
+    "futures_key": "NSE_FO|49032|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "WIPRO|2026-10-27": {
+    "futures_key": "NSE_FO|49033|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "YESBANK|2026-10-27": {
+    "futures_key": "NSE_FO|49036|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ZYDUSLIFE|2026-10-27": {
+    "futures_key": "NSE_FO|49037|27-10-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIGREEN|2026-11-23": {
+    "futures_key": "NSE_FO|61479|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENT|2026-11-23": {
+    "futures_key": "NSE_FO|61478|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPOWER|2026-11-23": {
+    "futures_key": "NSE_FO|61481|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPORTS|2026-11-23": {
+    "futures_key": "NSE_FO|61480|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ABCAPITAL|2026-11-23": {
+    "futures_key": "NSE_FO|61476|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ABB|2026-11-23": {
+    "futures_key": "NSE_FO|61475|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "360ONE|2026-11-23": {
+    "futures_key": "NSE_FO|61474|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "AMBER|2026-11-23": {
+    "futures_key": "NSE_FO|61483|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ALKEM|2026-11-23": {
+    "futures_key": "NSE_FO|61482|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENSOL|2026-11-23": {
+    "futures_key": "NSE_FO|61477|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "AMBUJACEM|2026-11-23": {
+    "futures_key": "NSE_FO|61484|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "APLAPOLLO|2026-11-23": {
+    "futures_key": "NSE_FO|61486|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ASTRAL|2026-11-23": {
+    "futures_key": "NSE_FO|61490|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ANGELONE|2026-11-23": {
+    "futures_key": "NSE_FO|61485|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "APOLLOHOSP|2026-11-23": {
+    "futures_key": "NSE_FO|61487|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ANANDRATHI|2026-11-23": {
+    "futures_key": "NSE_FO|58890|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ASHOKLEY|2026-11-23": {
+    "futures_key": "NSE_FO|61488|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ASIANPAINT|2026-11-23": {
+    "futures_key": "NSE_FO|61489|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ATHERENERG|2026-11-23": {
+    "futures_key": "NSE_FO|61497|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "AUBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61502|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "AUROPHARMA|2026-11-23": {
+    "futures_key": "NSE_FO|61503|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJFINSV|2026-11-23": {
+    "futures_key": "NSE_FO|61506|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "AXISBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61504|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJ-AUTO|2026-11-23": {
+    "futures_key": "NSE_FO|61505|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BANDHANBNK|2026-11-23": {
+    "futures_key": "NSE_FO|61508|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BAJFINANCE|2026-11-23": {
+    "futures_key": "NSE_FO|61507|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BANKBARODA|2026-11-23": {
+    "futures_key": "NSE_FO|61509|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BANKINDIA|2026-11-23": {
+    "futures_key": "NSE_FO|61510|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BEL|2026-11-23": {
+    "futures_key": "NSE_FO|61512|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BDL|2026-11-23": {
+    "futures_key": "NSE_FO|61511|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BHARATFORG|2026-11-23": {
+    "futures_key": "NSE_FO|61513|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BIOCON|2026-11-23": {
+    "futures_key": "NSE_FO|61520|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BHARTIARTL|2026-11-23": {
+    "futures_key": "NSE_FO|61515|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BHEL|2026-11-23": {
+    "futures_key": "NSE_FO|61516|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BLUESTARCO|2026-11-23": {
+    "futures_key": "NSE_FO|61521|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BRITANNIA|2026-11-23": {
+    "futures_key": "NSE_FO|61524|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BPCL|2026-11-23": {
+    "futures_key": "NSE_FO|61523|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "BSE|2026-11-23": {
+    "futures_key": "NSE_FO|61525|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CAMS|2026-11-23": {
+    "futures_key": "NSE_FO|61526|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CANBK|2026-11-23": {
+    "futures_key": "NSE_FO|61527|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CHOLAFIN|2026-11-23": {
+    "futures_key": "NSE_FO|61538|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CGPOWER|2026-11-23": {
+    "futures_key": "NSE_FO|61537|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CDSL|2026-11-23": {
+    "futures_key": "NSE_FO|61528|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CIPLA|2026-11-23": {
+    "futures_key": "NSE_FO|61539|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "COALINDIA|2026-11-23": {
+    "futures_key": "NSE_FO|61540|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "COCHINSHIP|2026-11-23": {
+    "futures_key": "NSE_FO|61541|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "COFORGE|2026-11-23": {
+    "futures_key": "NSE_FO|61542|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CONCOR|2026-11-23": {
+    "futures_key": "NSE_FO|61544|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "COLPAL|2026-11-23": {
+    "futures_key": "NSE_FO|61543|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "COROMANDEL|2026-11-23": {
+    "futures_key": "NSE_FO|54913|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CUB|2026-11-23": {
+    "futures_key": "NSE_FO|54919|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CROMPTON|2026-11-23": {
+    "futures_key": "NSE_FO|61545|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "CUMMINSIND|2026-11-23": {
+    "futures_key": "NSE_FO|61546|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DATAPATTNS|2026-11-23": {
+    "futures_key": "NSE_FO|54924|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DABUR|2026-11-23": {
+    "futures_key": "NSE_FO|61555|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DIVISLAB|2026-11-23": {
+    "futures_key": "NSE_FO|61558|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DELHIVERY|2026-11-23": {
+    "futures_key": "NSE_FO|61556|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DIXON|2026-11-23": {
+    "futures_key": "NSE_FO|61560|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DLF|2026-11-23": {
+    "futures_key": "NSE_FO|61561|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DMART|2026-11-23": {
+    "futures_key": "NSE_FO|61562|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ENRIN|2026-11-23": {
+    "futures_key": "NSE_FO|58957|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "EICHERMOT|2026-11-23": {
+    "futures_key": "NSE_FO|61564|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "DRREDDY|2026-11-23": {
+    "futures_key": "NSE_FO|61563|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ETERNAL|2026-11-23": {
+    "futures_key": "NSE_FO|61565|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "FEDERALBNK|2026-11-23": {
+    "futures_key": "NSE_FO|61566|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "FORCEMOT|2026-11-23": {
+    "futures_key": "NSE_FO|61567|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "FORTIS|2026-11-23": {
+    "futures_key": "NSE_FO|61568|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GAIL|2026-11-23": {
+    "futures_key": "NSE_FO|61569|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GLENMARK|2026-11-23": {
+    "futures_key": "NSE_FO|61570|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GMRAIRPORT|2026-11-23": {
+    "futures_key": "NSE_FO|61571|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJCP|2026-11-23": {
+    "futures_key": "NSE_FO|61573|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GODFRYPHLP|2026-11-23": {
+    "futures_key": "NSE_FO|61572|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJPROP|2026-11-23": {
+    "futures_key": "NSE_FO|61574|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GRASIM|2026-11-23": {
+    "futures_key": "NSE_FO|61575|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "GVT&D|2026-11-23": {
+    "futures_key": "NSE_FO|61576|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HAL|2026-11-23": {
+    "futures_key": "NSE_FO|61578|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HAVELLS|2026-11-23": {
+    "futures_key": "NSE_FO|61579|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCAMC|2026-11-23": {
+    "futures_key": "NSE_FO|61581|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HCLTECH|2026-11-23": {
+    "futures_key": "NSE_FO|61580|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61582|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HEROMOTOCO|2026-11-23": {
+    "futures_key": "NSE_FO|61584|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HINDALCO|2026-11-23": {
+    "futures_key": "NSE_FO|61585|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCLIFE|2026-11-23": {
+    "futures_key": "NSE_FO|61583|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HINDPETRO|2026-11-23": {
+    "futures_key": "NSE_FO|61590|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HINDUNILVR|2026-11-23": {
+    "futures_key": "NSE_FO|61591|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HYUNDAI|2026-11-23": {
+    "futures_key": "NSE_FO|61594|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "HINDZINC|2026-11-23": {
+    "futures_key": "NSE_FO|61592|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61595|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIGI|2026-11-23": {
+    "futures_key": "NSE_FO|61596|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IEX|2026-11-23": {
+    "futures_key": "NSE_FO|61600|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ICICILIFE|2026-11-23": {
+    "futures_key": "NSE_FO|61597|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IDFCFIRSTB|2026-11-23": {
+    "futures_key": "NSE_FO|61599|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IDEA|2026-11-23": {
+    "futures_key": "NSE_FO|61598|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INDHOTEL|2026-11-23": {
+    "futures_key": "NSE_FO|61601|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSINDBK|2026-11-23": {
+    "futures_key": "NSE_FO|61606|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INDIGO|2026-11-23": {
+    "futures_key": "NSE_FO|61603|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INDIANB|2026-11-23": {
+    "futures_key": "NSE_FO|61602|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INFY|2026-11-23": {
+    "futures_key": "NSE_FO|61608|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSTOWER|2026-11-23": {
+    "futures_key": "NSE_FO|61607|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "INOXWIND|2026-11-23": {
+    "futures_key": "NSE_FO|61611|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IOC|2026-11-23": {
+    "futures_key": "NSE_FO|61612|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IRFC|2026-11-23": {
+    "futures_key": "NSE_FO|61614|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "IREDA|2026-11-23": {
+    "futures_key": "NSE_FO|61613|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "JINDALSTEL|2026-11-23": {
+    "futures_key": "NSE_FO|61616|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ITC|2026-11-23": {
+    "futures_key": "NSE_FO|61615|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "JIOFIN|2026-11-23": {
+    "futures_key": "NSE_FO|61617|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "JSWENERGY|2026-11-23": {
+    "futures_key": "NSE_FO|61618|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "JSWSTEEL|2026-11-23": {
+    "futures_key": "NSE_FO|61619|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "JUBLFOOD|2026-11-23": {
+    "futures_key": "NSE_FO|61620|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KALYANKJIL|2026-11-23": {
+    "futures_key": "NSE_FO|61621|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KEI|2026-11-23": {
+    "futures_key": "NSE_FO|61625|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KFINTECH|2026-11-23": {
+    "futures_key": "NSE_FO|61626|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KARURVYSYA|2026-11-23": {
+    "futures_key": "NSE_FO|55040|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KOTAKBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61627|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KPITTECH|2026-11-23": {
+    "futures_key": "NSE_FO|61628|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LAURUSLABS|2026-11-23": {
+    "futures_key": "NSE_FO|61629|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LICHSGFIN|2026-11-23": {
+    "futures_key": "NSE_FO|61630|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LODHA|2026-11-23": {
+    "futures_key": "NSE_FO|61632|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LICI|2026-11-23": {
+    "futures_key": "NSE_FO|61631|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LT|2026-11-23": {
+    "futures_key": "NSE_FO|61633|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MAHABANK|2026-11-23": {
+    "futures_key": "NSE_FO|61640|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LTM|2026-11-23": {
+    "futures_key": "NSE_FO|61635|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LUPIN|2026-11-23": {
+    "futures_key": "NSE_FO|61636|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "LTF|2026-11-23": {
+    "futures_key": "NSE_FO|61634|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "M&M|2026-11-23": {
+    "futures_key": "NSE_FO|61637|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MANAPPURAM|2026-11-23": {
+    "futures_key": "NSE_FO|61641|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MANKIND|2026-11-23": {
+    "futures_key": "NSE_FO|61642|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MARICO|2026-11-23": {
+    "futures_key": "NSE_FO|61643|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MARUTI|2026-11-23": {
+    "futures_key": "NSE_FO|61644|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MAXHEALTH|2026-11-23": {
+    "futures_key": "NSE_FO|61645|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MOTILALOFS|2026-11-23": {
+    "futures_key": "NSE_FO|61652|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MOTHERSON|2026-11-23": {
+    "futures_key": "NSE_FO|61651|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MPHASIS|2026-11-23": {
+    "futures_key": "NSE_FO|61653|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MCX|2026-11-23": {
+    "futures_key": "NSE_FO|61649|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MFSL|2026-11-23": {
+    "futures_key": "NSE_FO|61650|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MUTHOOTFIN|2026-11-23": {
+    "futures_key": "NSE_FO|61654|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "MAZDOCK|2026-11-23": {
+    "futures_key": "NSE_FO|61648|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NAM-INDIA|2026-11-23": {
+    "futures_key": "NSE_FO|61655|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NATIONALUM|2026-11-23": {
+    "futures_key": "NSE_FO|61656|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NAUKRI|2026-11-23": {
+    "futures_key": "NSE_FO|61657|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NMDC|2026-11-23": {
+    "futures_key": "NSE_FO|61663|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NBCC|2026-11-23": {
+    "futures_key": "NSE_FO|61658|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NTPC|2026-11-23": {
+    "futures_key": "NSE_FO|61664|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NYKAA|2026-11-23": {
+    "futures_key": "NSE_FO|61665|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NHPC|2026-11-23": {
+    "futures_key": "NSE_FO|61662|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NAVINFLUOR|2026-11-23": {
+    "futures_key": "NSE_FO|55076|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "NESTLEIND|2026-11-23": {
+    "futures_key": "NSE_FO|61661|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "OBEROIRLTY|2026-11-23": {
+    "futures_key": "NSE_FO|61666|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "OFSS|2026-11-23": {
+    "futures_key": "NSE_FO|61667|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "OIL|2026-11-23": {
+    "futures_key": "NSE_FO|61668|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PFC|2026-11-23": {
+    "futures_key": "NSE_FO|61677|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PERSISTENT|2026-11-23": {
+    "futures_key": "NSE_FO|61675|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PAGEIND|2026-11-23": {
+    "futures_key": "NSE_FO|61672|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ONGC|2026-11-23": {
+    "futures_key": "NSE_FO|61669|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PATANJALI|2026-11-23": {
+    "futures_key": "NSE_FO|61673|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PAYTM|2026-11-23": {
+    "futures_key": "NSE_FO|61674|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PETRONET|2026-11-23": {
+    "futures_key": "NSE_FO|61676|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PGEL|2026-11-23": {
+    "futures_key": "NSE_FO|61678|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PHOENIXLTD|2026-11-23": {
+    "futures_key": "NSE_FO|61679|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PIDILITIND|2026-11-23": {
+    "futures_key": "NSE_FO|61680|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PIIND|2026-11-23": {
+    "futures_key": "NSE_FO|61681|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PNBHOUSING|2026-11-23": {
+    "futures_key": "NSE_FO|61683|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "POWERGRID|2026-11-23": {
+    "futures_key": "NSE_FO|61690|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "POWERINDIA|2026-11-23": {
+    "futures_key": "NSE_FO|61691|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "POLYCAB|2026-11-23": {
+    "futures_key": "NSE_FO|61689|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "POLICYBZR|2026-11-23": {
+    "futures_key": "NSE_FO|61686|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PNB|2026-11-23": {
+    "futures_key": "NSE_FO|61682|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PRESTIGE|2026-11-23": {
+    "futures_key": "NSE_FO|61693|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "PREMIERENE|2026-11-23": {
+    "futures_key": "NSE_FO|61692|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "RADICO|2026-11-23": {
+    "futures_key": "NSE_FO|61694|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "RVNL|2026-11-23": {
+    "futures_key": "NSE_FO|61698|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "RELIANCE|2026-11-23": {
+    "futures_key": "NSE_FO|61697|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "RBLBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61695|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SAGILITY|2026-11-23": {
+    "futures_key": "NSE_FO|61701|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "RECLTD|2026-11-23": {
+    "futures_key": "NSE_FO|61696|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SAIL|2026-11-23": {
+    "futures_key": "NSE_FO|61702|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SBICARD|2026-11-23": {
+    "futures_key": "NSE_FO|61704|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SBIN|2026-11-23": {
+    "futures_key": "NSE_FO|61706|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SBILIFE|2026-11-23": {
+    "futures_key": "NSE_FO|61705|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SHREECEM|2026-11-23": {
+    "futures_key": "NSE_FO|61707|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SOLARINDS|2026-11-23": {
+    "futures_key": "NSE_FO|61710|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SUNPHARMA|2026-11-23": {
+    "futures_key": "NSE_FO|61713|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SHRIRAMFIN|2026-11-23": {
+    "futures_key": "NSE_FO|61708|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SIEMENS|2026-11-23": {
+    "futures_key": "NSE_FO|61709|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SUPREMEIND|2026-11-23": {
+    "futures_key": "NSE_FO|61714|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SONACOMS|2026-11-23": {
+    "futures_key": "NSE_FO|61711|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SWIGGY|2026-11-23": {
+    "futures_key": "NSE_FO|61716|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SUZLON|2026-11-23": {
+    "futures_key": "NSE_FO|61715|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SRF|2026-11-23": {
+    "futures_key": "NSE_FO|61712|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "SYRMA|2026-11-23": {
+    "futures_key": "NSE_FO|55144|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TIINDIA|2026-11-23": {
+    "futures_key": "NSE_FO|61728|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TCS|2026-11-23": {
+    "futures_key": "NSE_FO|61724|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TATASTEEL|2026-11-23": {
+    "futures_key": "NSE_FO|61723|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TATAELXSI|2026-11-23": {
+    "futures_key": "NSE_FO|61721|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TATAPOWER|2026-11-23": {
+    "futures_key": "NSE_FO|61722|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TATACONSUM|2026-11-23": {
+    "futures_key": "NSE_FO|61718|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TECHM|2026-11-23": {
+    "futures_key": "NSE_FO|61725|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TITAN|2026-11-23": {
+    "futures_key": "NSE_FO|61729|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TMPV|2026-11-23": {
+    "futures_key": "NSE_FO|61730|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TORNTPHARM|2026-11-23": {
+    "futures_key": "NSE_FO|61731|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TVSMOTOR|2026-11-23": {
+    "futures_key": "NSE_FO|61735|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "UNOMINDA|2026-11-23": {
+    "futures_key": "NSE_FO|61739|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "UNIONBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61737|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "TRENT|2026-11-23": {
+    "futures_key": "NSE_FO|61732|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "UNITDSPR|2026-11-23": {
+    "futures_key": "NSE_FO|61738|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ULTRACEMCO|2026-11-23": {
+    "futures_key": "NSE_FO|61736|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "UJJIVANSFB|2026-11-23": {
+    "futures_key": "NSE_FO|59141|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "VBL|2026-11-23": {
+    "futures_key": "NSE_FO|61741|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "UPL|2026-11-23": {
+    "futures_key": "NSE_FO|61740|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "VEDL|2026-11-23": {
+    "futures_key": "NSE_FO|61742|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "VOLTAS|2026-11-23": {
+    "futures_key": "NSE_FO|61744|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ZYDUSLIFE|2026-11-23": {
+    "futures_key": "NSE_FO|61751|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "VMM|2026-11-23": {
+    "futures_key": "NSE_FO|61743|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "WIPRO|2026-11-23": {
+    "futures_key": "NSE_FO|61746|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "YESBANK|2026-11-23": {
+    "futures_key": "NSE_FO|61750|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "WAAREEENER|2026-11-23": {
+    "futures_key": "NSE_FO|61745|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "KAYNES|2026-11-23": {
+    "futures_key": "NSE_FO|61624|23-11-2026",
+    "expiry_source": "expired"
+  },
+  "ABCAPITAL|2026-12-29": {
+    "futures_key": "NSE_FO|58880|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ACUTAAS|2026-12-29": {
+    "futures_key": "NSE_FO|67131|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "360ONE|2026-12-29": {
+    "futures_key": "NSE_FO|58878|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPORTS|2026-12-29": {
+    "futures_key": "NSE_FO|58884|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENSOL|2026-12-29": {
+    "futures_key": "NSE_FO|58881|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIPOWER|2026-12-29": {
+    "futures_key": "NSE_FO|58885|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ALKEM|2026-12-29": {
+    "futures_key": "NSE_FO|58886|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AMBER|2026-12-29": {
+    "futures_key": "NSE_FO|58887|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "APARINDS|2026-12-29": {
+    "futures_key": "NSE_FO|67144|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ANGELONE|2026-12-29": {
+    "futures_key": "NSE_FO|58892|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "APOLLOHOSP|2026-12-29": {
+    "futures_key": "NSE_FO|58894|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "APLAPOLLO|2026-12-29": {
+    "futures_key": "NSE_FO|58893|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ASHOKLEY|2026-12-29": {
+    "futures_key": "NSE_FO|58895|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ASTRAL|2026-12-29": {
+    "futures_key": "NSE_FO|58897|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AXISBANK|2026-12-29": {
+    "futures_key": "NSE_FO|58909|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AUBANK|2026-12-29": {
+    "futures_key": "NSE_FO|58907|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJ-AUTO|2026-12-29": {
+    "futures_key": "NSE_FO|58910|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BANKBARODA|2026-12-29": {
+    "futures_key": "NSE_FO|58918|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BEL|2026-12-29": {
+    "futures_key": "NSE_FO|58921|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BHEL|2026-12-29": {
+    "futures_key": "NSE_FO|58924|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BDL|2026-12-29": {
+    "futures_key": "NSE_FO|58920|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BLUESTARCO|2026-12-29": {
+    "futures_key": "NSE_FO|58926|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BOSCHLTD|2026-12-29": {
+    "futures_key": "NSE_FO|58927|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CHOLAFIN|2026-12-29": {
+    "futures_key": "NSE_FO|58935|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CGPOWER|2026-12-29": {
+    "futures_key": "NSE_FO|58934|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CIPLA|2026-12-29": {
+    "futures_key": "NSE_FO|58936|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BSE|2026-12-29": {
+    "futures_key": "NSE_FO|58930|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CDSL|2026-12-29": {
+    "futures_key": "NSE_FO|58933|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "COALINDIA|2026-12-29": {
+    "futures_key": "NSE_FO|58937|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "COFORGE|2026-12-29": {
+    "futures_key": "NSE_FO|58940|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DABUR|2026-12-29": {
+    "futures_key": "NSE_FO|58946|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "COLPAL|2026-12-29": {
+    "futures_key": "NSE_FO|58941|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CROMPTON|2026-12-29": {
+    "futures_key": "NSE_FO|58944|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DATAPATTNS|2026-12-29": {
+    "futures_key": "NSE_FO|54925|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CONCOR|2026-12-29": {
+    "futures_key": "NSE_FO|58942|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DELHIVERY|2026-12-29": {
+    "futures_key": "NSE_FO|58947|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DIVISLAB|2026-12-29": {
+    "futures_key": "NSE_FO|58948|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ENRIN|2026-12-29": {
+    "futures_key": "NSE_FO|58958|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DLF|2026-12-29": {
+    "futures_key": "NSE_FO|58950|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "EICHERMOT|2026-12-29": {
+    "futures_key": "NSE_FO|58953|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DRREDDY|2026-12-29": {
+    "futures_key": "NSE_FO|58952|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "DMART|2026-12-29": {
+    "futures_key": "NSE_FO|58951|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "FEDERALBNK|2026-12-29": {
+    "futures_key": "NSE_FO|58960|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJCP|2026-12-29": {
+    "futures_key": "NSE_FO|58971|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GLENMARK|2026-12-29": {
+    "futures_key": "NSE_FO|58965|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GAIL|2026-12-29": {
+    "futures_key": "NSE_FO|58963|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GVT&D|2026-12-29": {
+    "futures_key": "NSE_FO|58974|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GMRAIRPORT|2026-12-29": {
+    "futures_key": "NSE_FO|58969|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GRASIM|2026-12-29": {
+    "futures_key": "NSE_FO|58973|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GODFRYPHLP|2026-12-29": {
+    "futures_key": "NSE_FO|58970|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "GODREJPROP|2026-12-29": {
+    "futures_key": "NSE_FO|58972|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HAVELLS|2026-12-29": {
+    "futures_key": "NSE_FO|58976|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HINDALCO|2026-12-29": {
+    "futures_key": "NSE_FO|58982|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HINDPETRO|2026-12-29": {
+    "futures_key": "NSE_FO|58983|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HINDUNILVR|2026-12-29": {
+    "futures_key": "NSE_FO|58984|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCBANK|2026-12-29": {
+    "futures_key": "NSE_FO|58979|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCAMC|2026-12-29": {
+    "futures_key": "NSE_FO|58978|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HINDZINC|2026-12-29": {
+    "futures_key": "NSE_FO|58987|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INDIANB|2026-12-29": {
+    "futures_key": "NSE_FO|58997|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIBANK|2026-12-29": {
+    "futures_key": "NSE_FO|58989|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INDIGO|2026-12-29": {
+    "futures_key": "NSE_FO|58998|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ICICIGI|2026-12-29": {
+    "futures_key": "NSE_FO|58990|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSINDBK|2026-12-29": {
+    "futures_key": "NSE_FO|58999|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "IOC|2026-12-29": {
+    "futures_key": "NSE_FO|59003|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INFY|2026-12-29": {
+    "futures_key": "NSE_FO|59001|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "JSWENERGY|2026-12-29": {
+    "futures_key": "NSE_FO|59008|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "IRFC|2026-12-29": {
+    "futures_key": "NSE_FO|59004|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INOXWIND|2026-12-29": {
+    "futures_key": "NSE_FO|59002|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "JINDALSTEL|2026-12-29": {
+    "futures_key": "NSE_FO|59006|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ITC|2026-12-29": {
+    "futures_key": "NSE_FO|59005|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "JSWSTEEL|2026-12-29": {
+    "futures_key": "NSE_FO|59009|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "JUBLFOOD|2026-12-29": {
+    "futures_key": "NSE_FO|59010|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KARURVYSYA|2026-12-29": {
+    "futures_key": "NSE_FO|55041|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KFINTECH|2026-12-29": {
+    "futures_key": "NSE_FO|59014|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KAYNES|2026-12-29": {
+    "futures_key": "NSE_FO|59012|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KOTAKBANK|2026-12-29": {
+    "futures_key": "NSE_FO|59015|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KEI|2026-12-29": {
+    "futures_key": "NSE_FO|59013|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KPITTECH|2026-12-29": {
+    "futures_key": "NSE_FO|59016|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LAURUSLABS|2026-12-29": {
+    "futures_key": "NSE_FO|59017|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LICHSGFIN|2026-12-29": {
+    "futures_key": "NSE_FO|59018|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LTF|2026-12-29": {
+    "futures_key": "NSE_FO|59025|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "M&M|2026-12-29": {
+    "futures_key": "NSE_FO|59030|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LUPIN|2026-12-29": {
+    "futures_key": "NSE_FO|59029|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LT|2026-12-29": {
+    "futures_key": "NSE_FO|59024|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LTM|2026-12-29": {
+    "futures_key": "NSE_FO|59028|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MARICO|2026-12-29": {
+    "futures_key": "NSE_FO|59035|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MUTHOOTFIN|2026-12-29": {
+    "futures_key": "NSE_FO|59044|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MOTILALOFS|2026-12-29": {
+    "futures_key": "NSE_FO|59042|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MOTHERSON|2026-12-29": {
+    "futures_key": "NSE_FO|59041|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MAZDOCK|2026-12-29": {
+    "futures_key": "NSE_FO|59038|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NAUKRI|2026-12-29": {
+    "futures_key": "NSE_FO|59048|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NMDC|2026-12-29": {
+    "futures_key": "NSE_FO|59052|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NESTLEIND|2026-12-29": {
+    "futures_key": "NSE_FO|59050|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NAVINFLUOR|2026-12-29": {
+    "futures_key": "NSE_FO|55078|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NHPC|2026-12-29": {
+    "futures_key": "NSE_FO|59051|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "OBEROIRLTY|2026-12-29": {
+    "futures_key": "NSE_FO|59057|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "OFSS|2026-12-29": {
+    "futures_key": "NSE_FO|59058|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "OIL|2026-12-29": {
+    "futures_key": "NSE_FO|59059|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PFC|2026-12-29": {
+    "futures_key": "NSE_FO|59080|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PAYTM|2026-12-29": {
+    "futures_key": "NSE_FO|59077|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PATANJALI|2026-12-29": {
+    "futures_key": "NSE_FO|59074|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PAGEIND|2026-12-29": {
+    "futures_key": "NSE_FO|59061|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PETRONET|2026-12-29": {
+    "futures_key": "NSE_FO|59079|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PGEL|2026-12-29": {
+    "futures_key": "NSE_FO|59081|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PHOENIXLTD|2026-12-29": {
+    "futures_key": "NSE_FO|59082|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "POLICYBZR|2026-12-29": {
+    "futures_key": "NSE_FO|59088|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "POWERINDIA|2026-12-29": {
+    "futures_key": "NSE_FO|59091|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PNB|2026-12-29": {
+    "futures_key": "NSE_FO|59086|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "POLYCAB|2026-12-29": {
+    "futures_key": "NSE_FO|59089|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PIDILITIND|2026-12-29": {
+    "futures_key": "NSE_FO|59083|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PREMIERENE|2026-12-29": {
+    "futures_key": "NSE_FO|59092|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "RECLTD|2026-12-29": {
+    "futures_key": "NSE_FO|59096|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "RADICO|2026-12-29": {
+    "futures_key": "NSE_FO|59094|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SAGILITY|2026-12-29": {
+    "futures_key": "NSE_FO|59099|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SBICARD|2026-12-29": {
+    "futures_key": "NSE_FO|59107|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "RBLBANK|2026-12-29": {
+    "futures_key": "NSE_FO|59095|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "RELIANCE|2026-12-29": {
+    "futures_key": "NSE_FO|59097|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SBIN|2026-12-29": {
+    "futures_key": "NSE_FO|59109|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SIEMENS|2026-12-29": {
+    "futures_key": "NSE_FO|59112|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SUPREMEIND|2026-12-29": {
+    "futures_key": "NSE_FO|59118|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SOLARINDS|2026-12-29": {
+    "futures_key": "NSE_FO|59113|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SHREECEM|2026-12-29": {
+    "futures_key": "NSE_FO|59110|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SRF|2026-12-29": {
+    "futures_key": "NSE_FO|59115|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SUNPHARMA|2026-12-29": {
+    "futures_key": "NSE_FO|59116|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SHRIRAMFIN|2026-12-29": {
+    "futures_key": "NSE_FO|59111|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SWIGGY|2026-12-29": {
+    "futures_key": "NSE_FO|59123|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SYRMA|2026-12-29": {
+    "futures_key": "NSE_FO|55145|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TCS|2026-12-29": {
+    "futures_key": "NSE_FO|59132|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TATASTEEL|2026-12-29": {
+    "futures_key": "NSE_FO|59131|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TATACONSUM|2026-12-29": {
+    "futures_key": "NSE_FO|59124|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TATAPOWER|2026-12-29": {
+    "futures_key": "NSE_FO|59126|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TATAELXSI|2026-12-29": {
+    "futures_key": "NSE_FO|59125|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TECHM|2026-12-29": {
+    "futures_key": "NSE_FO|59133|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TITAN|2026-12-29": {
+    "futures_key": "NSE_FO|59135|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ULTRACEMCO|2026-12-29": {
+    "futures_key": "NSE_FO|59144|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TORNTPHARM|2026-12-29": {
+    "futures_key": "NSE_FO|59137|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "UNOMINDA|2026-12-29": {
+    "futures_key": "NSE_FO|59147|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TVSMOTOR|2026-12-29": {
+    "futures_key": "NSE_FO|59139|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "UNITDSPR|2026-12-29": {
+    "futures_key": "NSE_FO|59146|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TRENT|2026-12-29": {
+    "futures_key": "NSE_FO|59138|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "UPL|2026-12-29": {
+    "futures_key": "NSE_FO|59148|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "VBL|2026-12-29": {
+    "futures_key": "NSE_FO|59149|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "VEDL|2026-12-29": {
+    "futures_key": "NSE_FO|59150|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "VOLTAS|2026-12-29": {
+    "futures_key": "NSE_FO|59152|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "WIPRO|2026-12-29": {
+    "futures_key": "NSE_FO|59154|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "YESBANK|2026-12-29": {
+    "futures_key": "NSE_FO|59155|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "VMM|2026-12-29": {
+    "futures_key": "NSE_FO|59151|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "WAAREEENER|2026-12-29": {
+    "futures_key": "NSE_FO|59153|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIGREEN|2026-12-29": {
+    "futures_key": "NSE_FO|58883|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AMBUJACEM|2026-12-29": {
+    "futures_key": "NSE_FO|58888|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ANANDRATHI|2026-12-29": {
+    "futures_key": "NSE_FO|58891|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ADANIENT|2026-12-29": {
+    "futures_key": "NSE_FO|58882|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BAJAJFINSV|2026-12-29": {
+    "futures_key": "NSE_FO|58911|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BHARATFORG|2026-12-29": {
+    "futures_key": "NSE_FO|58922|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BANKINDIA|2026-12-29": {
+    "futures_key": "NSE_FO|58919|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BHARTIARTL|2026-12-29": {
+    "futures_key": "NSE_FO|58923|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BRITANNIA|2026-12-29": {
+    "futures_key": "NSE_FO|58929|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "COCHINSHIP|2026-12-29": {
+    "futures_key": "NSE_FO|58938|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CUB|2026-12-29": {
+    "futures_key": "NSE_FO|54920|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "FORCEMOT|2026-12-29": {
+    "futures_key": "NSE_FO|58961|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ETERNAL|2026-12-29": {
+    "futures_key": "NSE_FO|58959|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "FORTIS|2026-12-29": {
+    "futures_key": "NSE_FO|58962|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HAL|2026-12-29": {
+    "futures_key": "NSE_FO|58975|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "COROMANDEL|2026-12-29": {
+    "futures_key": "NSE_FO|54914|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CUMMINSIND|2026-12-29": {
+    "futures_key": "NSE_FO|58945|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HDFCLIFE|2026-12-29": {
+    "futures_key": "NSE_FO|58980|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HEROMOTOCO|2026-12-29": {
+    "futures_key": "NSE_FO|58981|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "JIOFIN|2026-12-29": {
+    "futures_key": "NSE_FO|59007|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INDUSTOWER|2026-12-29": {
+    "futures_key": "NSE_FO|59000|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ICICILIFE|2026-12-29": {
+    "futures_key": "NSE_FO|58991|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "INDHOTEL|2026-12-29": {
+    "futures_key": "NSE_FO|58994|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "KALYANKJIL|2026-12-29": {
+    "futures_key": "NSE_FO|59011|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LICI|2026-12-29": {
+    "futures_key": "NSE_FO|59021|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MARUTI|2026-12-29": {
+    "futures_key": "NSE_FO|59036|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MAXHEALTH|2026-12-29": {
+    "futures_key": "NSE_FO|59037|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MANKIND|2026-12-29": {
+    "futures_key": "NSE_FO|59033|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MFSL|2026-12-29": {
+    "futures_key": "NSE_FO|59040|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MAHABANK|2026-12-29": {
+    "futures_key": "NSE_FO|59031|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NAM-INDIA|2026-12-29": {
+    "futures_key": "NSE_FO|59046|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PIIND|2026-12-29": {
+    "futures_key": "NSE_FO|59084|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PNBHOUSING|2026-12-29": {
+    "futures_key": "NSE_FO|59087|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ONGC|2026-12-29": {
+    "futures_key": "NSE_FO|59060|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "POWERGRID|2026-12-29": {
+    "futures_key": "NSE_FO|59090|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "RVNL|2026-12-29": {
+    "futures_key": "NSE_FO|59098|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SAIL|2026-12-29": {
+    "futures_key": "NSE_FO|59106|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TIINDIA|2026-12-29": {
+    "futures_key": "NSE_FO|59134|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SBILIFE|2026-12-29": {
+    "futures_key": "NSE_FO|59108|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "UJJIVANSFB|2026-12-29": {
+    "futures_key": "NSE_FO|59142|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SUZLON|2026-12-29": {
+    "futures_key": "NSE_FO|59119|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BIOCON|2026-12-29": {
+    "futures_key": "NSE_FO|58925|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BPCL|2026-12-29": {
+    "futures_key": "NSE_FO|58928|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ASIANPAINT|2026-12-29": {
+    "futures_key": "NSE_FO|58896|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BAJFINANCE|2026-12-29": {
+    "futures_key": "NSE_FO|58916|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AUROPHARMA|2026-12-29": {
+    "futures_key": "NSE_FO|58908|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HCLTECH|2026-12-29": {
+    "futures_key": "NSE_FO|58977|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "HYUNDAI|2026-12-29": {
+    "futures_key": "NSE_FO|58988|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "LODHA|2026-12-29": {
+    "futures_key": "NSE_FO|59022|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "IDFCFIRSTB|2026-12-29": {
+    "futures_key": "NSE_FO|58993|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MCX|2026-12-29": {
+    "futures_key": "NSE_FO|59039|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "IDEA|2026-12-29": {
+    "futures_key": "NSE_FO|58992|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NATIONALUM|2026-12-29": {
+    "futures_key": "NSE_FO|59047|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NYKAA|2026-12-29": {
+    "futures_key": "NSE_FO|59056|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "TMPV|2026-12-29": {
+    "futures_key": "NSE_FO|59136|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ZYDUSLIFE|2026-12-29": {
+    "futures_key": "NSE_FO|59156|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "SONACOMS|2026-12-29": {
+    "futures_key": "NSE_FO|59114|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PRESTIGE|2026-12-29": {
+    "futures_key": "NSE_FO|59093|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ATHERENERG|2026-12-29": {
+    "futures_key": "NSE_FO|58906|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "MPHASIS|2026-12-29": {
+    "futures_key": "NSE_FO|59043|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "ABB|2026-12-29": {
+    "futures_key": "NSE_FO|58879|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "CANBK|2026-12-29": {
+    "futures_key": "NSE_FO|58932|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NTPC|2026-12-29": {
+    "futures_key": "NSE_FO|59055|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "NBCC|2026-12-29": {
+    "futures_key": "NSE_FO|59049|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "UNIONBANK|2026-12-29": {
+    "futures_key": "NSE_FO|59145|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "PERSISTENT|2026-12-29": {
+    "futures_key": "NSE_FO|59078|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "BANDHANBNK|2026-12-29": {
+    "futures_key": "NSE_FO|58917|29-12-2026",
+    "expiry_source": "expired"
+  },
+  "AMBUJACEM|2026-10-27": {
+    "futures_key": "NSE_FO|48725|27-10-2026",
+    "expiry_source": "expired"
+  }
+}

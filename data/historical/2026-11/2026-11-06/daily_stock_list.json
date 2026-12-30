@@ -1,0 +1,1526 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-06",
+  "month": "2026-11",
+  "cycle_month": "2026-11",
+  "cycle_expiry": "2026-11-23",
+  "monthly_total": 218,
+  "eligible_count": 216,
+  "expiry_summary": {
+    "2026-11-23": 216
+  },
+  "stocks": [
+    {
+      "symbol": "360ONE",
+      "equity_key": "NSE_EQ|INE466L01038",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61474|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ABB",
+      "equity_key": "NSE_EQ|INE117A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61475|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "equity_key": "NSE_EQ|INE674K01013",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61476|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "equity_key": "NSE_EQ|INE931S01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61477|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ADANIENT",
+      "equity_key": "NSE_EQ|INE423A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61478|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "equity_key": "NSE_EQ|INE364U01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61479|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "equity_key": "NSE_EQ|INE742F01042",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61480|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "equity_key": "NSE_EQ|INE814H01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61481|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ALKEM",
+      "equity_key": "NSE_EQ|INE540L01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61482|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "AMBER",
+      "equity_key": "NSE_EQ|INE371P01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61483|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "equity_key": "NSE_EQ|INE079A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61484|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "equity_key": "NSE_EQ|INE463V01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|58890|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ANGELONE",
+      "equity_key": "NSE_EQ|INE732I01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61485|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "equity_key": "NSE_EQ|INE702C01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61486|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "equity_key": "NSE_EQ|INE437A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61487|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "equity_key": "NSE_EQ|INE208A01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61488|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "equity_key": "NSE_EQ|INE021A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61489|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ASTRAL",
+      "equity_key": "NSE_EQ|INE006I01046",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61490|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "equity_key": "NSE_EQ|INE0LEZ01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61497|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "AUBANK",
+      "equity_key": "NSE_EQ|INE949L01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61502|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "equity_key": "NSE_EQ|INE406A01037",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61503|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "AXISBANK",
+      "equity_key": "NSE_EQ|INE238A01034",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61504|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "equity_key": "NSE_EQ|INE917I01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61505|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "equity_key": "NSE_EQ|INE918I01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61506|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "equity_key": "NSE_EQ|INE296A01032",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61507|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "equity_key": "NSE_EQ|INE545U01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61508|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "equity_key": "NSE_EQ|INE028A01039",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61509|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "equity_key": "NSE_EQ|INE084A01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61510|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BDL",
+      "equity_key": "NSE_EQ|INE171Z01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61511|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BEL",
+      "equity_key": "NSE_EQ|INE263A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61512|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BHARATFORG",
+      "equity_key": "NSE_EQ|INE465A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61513|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "equity_key": "NSE_EQ|INE397D01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61515|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BHEL",
+      "equity_key": "NSE_EQ|INE257A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61516|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BIOCON",
+      "equity_key": "NSE_EQ|INE376G01013",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61520|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "equity_key": "NSE_EQ|INE472A01039",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61521|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BPCL",
+      "equity_key": "NSE_EQ|INE029A01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61523|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "equity_key": "NSE_EQ|INE216A01030",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61524|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "BSE",
+      "equity_key": "NSE_EQ|INE118H01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61525|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CAMS",
+      "equity_key": "NSE_EQ|INE596I01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61526|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CANBK",
+      "equity_key": "NSE_EQ|INE476A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61527|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CDSL",
+      "equity_key": "NSE_EQ|INE736A01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61528|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CGPOWER",
+      "equity_key": "NSE_EQ|INE067A01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61537|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "equity_key": "NSE_EQ|INE121A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61538|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CIPLA",
+      "equity_key": "NSE_EQ|INE059A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61539|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "COALINDIA",
+      "equity_key": "NSE_EQ|INE522F01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61540|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "equity_key": "NSE_EQ|INE704P01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61541|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "COFORGE",
+      "equity_key": "NSE_EQ|INE591G01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61542|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "COLPAL",
+      "equity_key": "NSE_EQ|INE259A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61543|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CONCOR",
+      "equity_key": "NSE_EQ|INE111A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61544|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "COROMANDEL",
+      "equity_key": "NSE_EQ|INE169A01031",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|54913|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CROMPTON",
+      "equity_key": "NSE_EQ|INE299U01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61545|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CUB",
+      "equity_key": "NSE_EQ|INE491A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|54919|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "equity_key": "NSE_EQ|INE298A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61546|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DABUR",
+      "equity_key": "NSE_EQ|INE016A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61555|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "equity_key": "NSE_EQ|INE0IX101010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|54924|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "equity_key": "NSE_EQ|INE148O01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61556|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "equity_key": "NSE_EQ|INE361B01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61558|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DIXON",
+      "equity_key": "NSE_EQ|INE935N01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61560|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DLF",
+      "equity_key": "NSE_EQ|INE271C01023",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61561|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DMART",
+      "equity_key": "NSE_EQ|INE192R01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61562|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "DRREDDY",
+      "equity_key": "NSE_EQ|INE089A01031",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61563|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "equity_key": "NSE_EQ|INE066A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61564|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ENRIN",
+      "equity_key": "NSE_EQ|INE1NPP01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|58957|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ETERNAL",
+      "equity_key": "NSE_EQ|INE758T01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61565|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "equity_key": "NSE_EQ|INE171A01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61566|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "equity_key": "NSE_EQ|INE451A01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61567|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "FORTIS",
+      "equity_key": "NSE_EQ|INE061F01013",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61568|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GAIL",
+      "equity_key": "NSE_EQ|INE129A01019",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61569|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GLENMARK",
+      "equity_key": "NSE_EQ|INE935A01035",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61570|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "equity_key": "NSE_EQ|INE776C01039",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61571|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "equity_key": "NSE_EQ|INE260B01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61572|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GODREJCP",
+      "equity_key": "NSE_EQ|INE102D01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61573|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GODREJPROP",
+      "equity_key": "NSE_EQ|INE484J01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61574|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GRASIM",
+      "equity_key": "NSE_EQ|INE047A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61575|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "GVT&D",
+      "equity_key": "NSE_EQ|INE200A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61576|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HAL",
+      "equity_key": "NSE_EQ|INE066F01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61578|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HAVELLS",
+      "equity_key": "NSE_EQ|INE176B01034",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61579|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HCLTECH",
+      "equity_key": "NSE_EQ|INE860A01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61580|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "equity_key": "NSE_EQ|INE127D01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61581|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "equity_key": "NSE_EQ|INE040A01034",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61582|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "equity_key": "NSE_EQ|INE795G01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61583|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "equity_key": "NSE_EQ|INE158A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61584|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HINDALCO",
+      "equity_key": "NSE_EQ|INE038A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61585|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HINDPETRO",
+      "equity_key": "NSE_EQ|INE094A01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61590|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "equity_key": "NSE_EQ|INE030A01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61591|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HINDZINC",
+      "equity_key": "NSE_EQ|INE267A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61592|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "equity_key": "NSE_EQ|INE0V6F01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61594|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "equity_key": "NSE_EQ|INE090A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61595|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ICICIGI",
+      "equity_key": "NSE_EQ|INE765G01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61596|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ICICILIFE",
+      "equity_key": "NSE_EQ|INE726G01019",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61597|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IDEA",
+      "equity_key": "NSE_EQ|INE669E01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61598|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "equity_key": "NSE_EQ|INE092T01019",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61599|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IEX",
+      "equity_key": "NSE_EQ|INE022Q01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61600|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INDHOTEL",
+      "equity_key": "NSE_EQ|INE053A01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61601|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INDIANB",
+      "equity_key": "NSE_EQ|INE562A01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61602|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INDIGO",
+      "equity_key": "NSE_EQ|INE646L01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61603|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "equity_key": "NSE_EQ|INE095A01012",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61606|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "equity_key": "NSE_EQ|INE121J01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61607|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INFY",
+      "equity_key": "NSE_EQ|INE009A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61608|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "INOXWIND",
+      "equity_key": "NSE_EQ|INE066P01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61611|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IOC",
+      "equity_key": "NSE_EQ|INE242A01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61612|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IREDA",
+      "equity_key": "NSE_EQ|INE202E01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61613|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "IRFC",
+      "equity_key": "NSE_EQ|INE053F01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61614|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ITC",
+      "equity_key": "NSE_EQ|INE154A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61615|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "equity_key": "NSE_EQ|INE749A01030",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61616|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "JIOFIN",
+      "equity_key": "NSE_EQ|INE758E01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61617|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "JSWENERGY",
+      "equity_key": "NSE_EQ|INE121E01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61618|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "equity_key": "NSE_EQ|INE019A01038",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61619|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "equity_key": "NSE_EQ|INE797F01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61620|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "equity_key": "NSE_EQ|INE303R01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61621|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "equity_key": "NSE_EQ|INE036D01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|55040|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KEI",
+      "equity_key": "NSE_EQ|INE878B01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61625|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KFINTECH",
+      "equity_key": "NSE_EQ|INE138Y01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61626|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "equity_key": "NSE_EQ|INE237A01036",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61627|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "KPITTECH",
+      "equity_key": "NSE_EQ|INE04I401011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61628|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "equity_key": "NSE_EQ|INE947Q01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61629|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "equity_key": "NSE_EQ|INE115A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61630|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LICI",
+      "equity_key": "NSE_EQ|INE0J1Y01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61631|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LODHA",
+      "equity_key": "NSE_EQ|INE670K01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61632|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LT",
+      "equity_key": "NSE_EQ|INE018A01030",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61633|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LTF",
+      "equity_key": "NSE_EQ|INE498L01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61634|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LTM",
+      "equity_key": "NSE_EQ|INE214T01019",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61635|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "LUPIN",
+      "equity_key": "NSE_EQ|INE326A01037",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61636|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "M&M",
+      "equity_key": "NSE_EQ|INE101A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61637|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MAHABANK",
+      "equity_key": "NSE_EQ|INE457A01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61640|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "equity_key": "NSE_EQ|INE522D01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61641|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MANKIND",
+      "equity_key": "NSE_EQ|INE634S01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61642|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MARICO",
+      "equity_key": "NSE_EQ|INE196A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61643|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MARUTI",
+      "equity_key": "NSE_EQ|INE585B01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61644|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "equity_key": "NSE_EQ|INE027H01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61645|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "equity_key": "NSE_EQ|INE249Z01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61648|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MCX",
+      "equity_key": "NSE_EQ|INE745G01043",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61649|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MFSL",
+      "equity_key": "NSE_EQ|INE180A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61650|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "equity_key": "NSE_EQ|INE775A01035",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61651|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "equity_key": "NSE_EQ|INE338I01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61652|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MPHASIS",
+      "equity_key": "NSE_EQ|INE356A01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61653|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "equity_key": "NSE_EQ|INE414G01012",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61654|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "equity_key": "NSE_EQ|INE298J01013",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61655|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NATIONALUM",
+      "equity_key": "NSE_EQ|INE139A01034",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61656|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NAUKRI",
+      "equity_key": "NSE_EQ|INE663F01032",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61657|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "equity_key": "NSE_EQ|INE048G01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|55076|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NBCC",
+      "equity_key": "NSE_EQ|INE095N01031",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61658|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "equity_key": "NSE_EQ|INE239A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61661|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NHPC",
+      "equity_key": "NSE_EQ|INE848E01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61662|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NMDC",
+      "equity_key": "NSE_EQ|INE584A01023",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61663|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NTPC",
+      "equity_key": "NSE_EQ|INE733E01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61664|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "NYKAA",
+      "equity_key": "NSE_EQ|INE388Y01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61665|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "equity_key": "NSE_EQ|INE093I01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61666|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "OFSS",
+      "equity_key": "NSE_EQ|INE881D01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61667|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "OIL",
+      "equity_key": "NSE_EQ|INE274J01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61668|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ONGC",
+      "equity_key": "NSE_EQ|INE213A01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61669|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PAGEIND",
+      "equity_key": "NSE_EQ|INE761H01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61672|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PATANJALI",
+      "equity_key": "NSE_EQ|INE619A01035",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61673|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PAYTM",
+      "equity_key": "NSE_EQ|INE982J01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61674|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "equity_key": "NSE_EQ|INE262H01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61675|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PETRONET",
+      "equity_key": "NSE_EQ|INE347G01014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61676|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PFC",
+      "equity_key": "NSE_EQ|INE134E01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61677|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PGEL",
+      "equity_key": "NSE_EQ|INE457L01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61678|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "equity_key": "NSE_EQ|INE211B01039",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61679|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "equity_key": "NSE_EQ|INE318A01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61680|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PIIND",
+      "equity_key": "NSE_EQ|INE603J01030",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61681|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PNB",
+      "equity_key": "NSE_EQ|INE160A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61682|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "equity_key": "NSE_EQ|INE572E01012",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61683|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "POLICYBZR",
+      "equity_key": "NSE_EQ|INE417T01026",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61686|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "POLYCAB",
+      "equity_key": "NSE_EQ|INE455K01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61689|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "POWERGRID",
+      "equity_key": "NSE_EQ|INE752E01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61690|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "equity_key": "NSE_EQ|INE07Y701011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61691|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PREMIERENE",
+      "equity_key": "NSE_EQ|INE0BS701011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61692|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "PRESTIGE",
+      "equity_key": "NSE_EQ|INE811K01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61693|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "RADICO",
+      "equity_key": "NSE_EQ|INE944F01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61694|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "RBLBANK",
+      "equity_key": "NSE_EQ|INE976G01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61695|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "RECLTD",
+      "equity_key": "NSE_EQ|INE020B01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61696|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "RELIANCE",
+      "equity_key": "NSE_EQ|INE002A01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61697|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "RVNL",
+      "equity_key": "NSE_EQ|INE415G01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61698|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SAGILITY",
+      "equity_key": "NSE_EQ|INE0W2G01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61701|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SAIL",
+      "equity_key": "NSE_EQ|INE114A01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61702|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SBICARD",
+      "equity_key": "NSE_EQ|INE018E01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61704|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SBILIFE",
+      "equity_key": "NSE_EQ|INE123W01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61705|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SBIN",
+      "equity_key": "NSE_EQ|INE062A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61706|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SHREECEM",
+      "equity_key": "NSE_EQ|INE070A01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61707|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "equity_key": "NSE_EQ|INE721A01047",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61708|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SIEMENS",
+      "equity_key": "NSE_EQ|INE003A01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61709|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "equity_key": "NSE_EQ|INE343H01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61710|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SONACOMS",
+      "equity_key": "NSE_EQ|INE073K01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61711|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SRF",
+      "equity_key": "NSE_EQ|INE647A01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61712|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "equity_key": "NSE_EQ|INE044A01036",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61713|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "equity_key": "NSE_EQ|INE195A01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61714|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SUZLON",
+      "equity_key": "NSE_EQ|INE040H01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61715|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SWIGGY",
+      "equity_key": "NSE_EQ|INE00H001014",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61716|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "SYRMA",
+      "equity_key": "NSE_EQ|INE0DYJ01015",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|55144|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "equity_key": "NSE_EQ|INE192A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61718|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "equity_key": "NSE_EQ|INE670A01012",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61721|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TATAPOWER",
+      "equity_key": "NSE_EQ|INE245A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61722|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "equity_key": "NSE_EQ|INE081A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61723|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TCS",
+      "equity_key": "NSE_EQ|INE467B01029",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61724|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TECHM",
+      "equity_key": "NSE_EQ|INE669C01036",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61725|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TIINDIA",
+      "equity_key": "NSE_EQ|INE974X01010",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61728|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TITAN",
+      "equity_key": "NSE_EQ|INE280A01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61729|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TMPV",
+      "equity_key": "NSE_EQ|INE155A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61730|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "equity_key": "NSE_EQ|INE685A01028",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61731|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TRENT",
+      "equity_key": "NSE_EQ|INE849A01020",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61732|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "equity_key": "NSE_EQ|INE494B01023",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61735|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "equity_key": "NSE_EQ|INE551W01018",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|59141|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "equity_key": "NSE_EQ|INE481G01011",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61736|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "equity_key": "NSE_EQ|INE692A01016",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61737|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "UNITDSPR",
+      "equity_key": "NSE_EQ|INE854D01024",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61738|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "equity_key": "NSE_EQ|INE405E01023",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61739|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "UPL",
+      "equity_key": "NSE_EQ|INE628A01036",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61740|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "VBL",
+      "equity_key": "NSE_EQ|INE200M01039",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61741|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "VEDL",
+      "equity_key": "NSE_EQ|INE205A01025",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61742|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "VMM",
+      "equity_key": "NSE_EQ|INE01EA01019",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61743|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "VOLTAS",
+      "equity_key": "NSE_EQ|INE226A01021",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61744|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "WAAREEENER",
+      "equity_key": "NSE_EQ|INE377N01017",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61745|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "WIPRO",
+      "equity_key": "NSE_EQ|INE075A01022",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61746|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "YESBANK",
+      "equity_key": "NSE_EQ|INE528G01035",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61750|23-11-2026",
+      "expiry_source": "expired"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "equity_key": "NSE_EQ|INE010B01027",
+      "expiry_date": "2026-11-23",
+      "futures_key": "NSE_FO|61751|23-11-2026",
+      "expiry_source": "expired"
+    }
+  ]
+}

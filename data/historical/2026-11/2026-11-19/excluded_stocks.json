@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-19",
+  "count": 2,
+  "excluded": [
+    {
+      "symbol": "KAYNES",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "reason": "futures_key_unresolved: Expired contract lookup failed: Upstox /v2/expired-instruments/future/contract failed (400): Invalid Instrument key"
+    }
+  ]
+}

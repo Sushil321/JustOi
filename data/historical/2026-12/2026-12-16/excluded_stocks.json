@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "count": 4,
+  "excluded": [
+    {
+      "symbol": "AMBUJACEM",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "KAYNES",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "reason": "banned_on_date"
+    },
+    {
+      "symbol": "SAIL",
+      "reason": "banned_on_date"
+    }
+  ]
+}

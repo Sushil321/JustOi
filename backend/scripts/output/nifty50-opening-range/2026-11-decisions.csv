@@ -1,0 +1,66 @@
+date,side,symbol,rank,status
+2026-11-02,BUY,HCLTECH,1,REJECT: opening range body too small
+2026-11-02,BUY,TCS,2,REJECT: opening range body too small
+2026-11-02,BUY,TRENT,3,REJECT: opening range candle direction
+2026-11-02,BUY,,,SKIP: top candidates failed filters
+2026-11-02,SELL,,,SKIP: market breadth gate
+2026-11-03,BUY,INDIGO,1,REJECT: opening range body too small
+2026-11-03,BUY,SHRIRAMFIN,2,REJECT: opening range candle direction
+2026-11-03,BUY,NESTLEIND,3,REJECT: opening range body too small
+2026-11-03,BUY,,,SKIP: top candidates failed filters
+2026-11-03,SELL,,,SKIP: market breadth gate
+2026-11-04,BUY,,,SKIP: market breadth gate
+2026-11-04,SELL,,,SKIP: market breadth gate
+2026-11-05,BUY,SHRIRAMFIN,1,SELECTED: waiting for opening-range break
+2026-11-05,BUY,SHRIRAMFIN,1,NO TRADE: stop distance 2.78% outside risk limits
+2026-11-05,SELL,,,SKIP: market breadth gate
+2026-11-06,BUY,,,SKIP: market breadth gate
+2026-11-06,SELL,HINDALCO,1,SELECTED: waiting for opening-range break
+2026-11-06,SELL,HINDALCO,1,NO TRADE: stop distance 3.36% outside risk limits
+2026-11-09,BUY,,,SKIP: market breadth gate
+2026-11-09,SELL,BHARTIARTL,1,SELECTED: waiting for opening-range break
+2026-11-09,SELL,BHARTIARTL,1,NO TRADE: stop distance 1.89% outside risk limits
+2026-11-11,BUY,INDIGO,1,SELECTED: waiting for opening-range break
+2026-11-11,BUY,INDIGO,1,NO TRADE: stop distance 1.99% outside risk limits
+2026-11-11,SELL,,,SKIP: market breadth gate
+2026-11-12,BUY,,,SKIP: market breadth gate
+2026-11-12,SELL,,,SKIP: market breadth gate
+2026-11-13,BUY,,,SKIP: market breadth gate
+2026-11-13,SELL,SHRIRAMFIN,1,SELECTED: waiting for opening-range break
+2026-11-13,SELL,SHRIRAMFIN,1,NO TRADE: opening range not broken by 10:30
+2026-11-16,BUY,EICHERMOT,1,REJECT: opening range body too small
+2026-11-16,BUY,ASIANPAINT,2,REJECT: opening range body too small
+2026-11-16,BUY,BHARTIARTL,3,SELECTED: waiting for opening-range break
+2026-11-16,BUY,BHARTIARTL,3,TRADE
+2026-11-16,SELL,,,SKIP: market breadth gate
+2026-11-17,BUY,BSE,1,SELECTED: waiting for opening-range break
+2026-11-17,BUY,BSE,1,TRADE
+2026-11-17,SELL,,,SKIP: market breadth gate
+2026-11-18,BUY,,,SKIP: market breadth gate
+2026-11-18,SELL,HINDALCO,1,REJECT: opening range body too small
+2026-11-18,SELL,HDFCLIFE,2,SELECTED: waiting for opening-range break
+2026-11-18,SELL,HDFCLIFE,2,TRADE
+2026-11-19,BUY,,,SKIP: market breadth gate
+2026-11-19,SELL,ETERNAL,1,REJECT: opening range body too small
+2026-11-19,SELL,INFY,2,REJECT: close not near directional extreme
+2026-11-19,SELL,TECHM,3,REJECT: opening range body too small
+2026-11-19,SELL,,,SKIP: top candidates failed filters
+2026-11-20,BUY,,,SKIP: market breadth gate
+2026-11-20,SELL,JSWSTEEL,1,SELECTED: waiting for opening-range break
+2026-11-20,SELL,JSWSTEEL,1,NO TRADE: stop distance 2.49% outside risk limits
+2026-11-23,BUY,SHRIRAMFIN,1,REJECT: opening range candle direction
+2026-11-23,BUY,TCS,2,REJECT: opening range body too small
+2026-11-23,BUY,APOLLOHOSP,3,SELECTED: waiting for opening-range break
+2026-11-23,BUY,APOLLOHOSP,3,TRADE
+2026-11-23,SELL,,,SKIP: market breadth gate
+2026-11-25,BUY,HDFCBANK,1,SELECTED: waiting for opening-range break
+2026-11-25,BUY,HDFCBANK,1,NO TRADE: opening range not broken by 10:30
+2026-11-25,SELL,,,SKIP: market breadth gate
+2026-11-26,BUY,,,SKIP: market breadth gate
+2026-11-26,SELL,BAJFINANCE,1,SELECTED: waiting for opening-range break
+2026-11-26,SELL,BAJFINANCE,1,NO TRADE: stop distance 1.48% outside risk limits
+2026-11-27,BUY,,,SKIP: market breadth gate
+2026-11-27,SELL,,,SKIP: market breadth gate
+2026-11-30,BUY,BSE,1,SELECTED: waiting for opening-range break
+2026-11-30,BUY,BSE,1,NO TRADE: stop distance 1.34% outside risk limits
+2026-11-30,SELL,,,SKIP: market breadth gate

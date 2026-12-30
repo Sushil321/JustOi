@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-17",
+  "count": 3,
+  "excluded": [
+    {
+      "symbol": "ACUTAAS",
+      "reason": "no_active_futures"
+    },
+    {
+      "symbol": "APARINDS",
+      "reason": "no_active_futures"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "reason": "futures_lookup_failed: Upstox /v2/expired-instruments/expiries failed (400): Invalid Instrument key"
+    }
+  ]
+}
